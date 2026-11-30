@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-11-26T14:05:57+00:00",
+ "gerado": "2026-11-30T14:02:40+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -798,6 +798,110 @@
     "etiquetas": [
      "conceito",
      "tokens",
+     "produtividade"
+    ]
+   }
+  },
+  {
+   "numero": 10,
+   "data": "2026-11-30",
+   "url": "/edicoes/010",
+   "pecas": [
+    {
+     "id": "resumo",
+     "slug": "claude-resumo-mensal-como-usas-ia",
+     "tipo": "Notícia",
+     "categoria": "Hábitos",
+     "produto": "Claude – resumo mensal (Reflect)",
+     "data_anuncio": "2026-11-24",
+     "titulo": "O Claude já te mostra, mês a mês, como o usas, e dá-te uma ou duas sugestões",
+     "lead": "O resumo mensal do Claude saiu de beta: temas, dias e horas em que mais o usas e uma ou duas sugestões. Está no plano gratuito e podes apagá-lo.",
+     "etiquetas": [
+      "claude",
+      "produtividade",
+      "privacidade",
+      "grátis"
+     ],
+     "prompt": "Vou colar o resumo de como usei um assistente de IA no último mês. A partir dele: 1) diz-me quais são as duas tarefas que mais repito e que compensava transformar num prompt guardado ou num projeto; 2) aponta uma tarefa em que eu provavelmente esteja a confiar demasiado na resposta sem a verificar; 3) propõe um único hábito concreto para o próximo mês, com a forma de eu saber se o cumpri. Sê direto e não me elogies.\n\n[cola aqui o resumo]",
+     "url": "/edicoes/010/claude-resumo-mensal-como-usas-ia"
+    },
+    {
+     "id": "gpt62",
+     "slug": "chatgpt-gpt-6-2-separador-chat-planos-pagos",
+     "tipo": "Notícia",
+     "categoria": "Assistentes",
+     "produto": "ChatGPT (GPT-6.2 no separador Chat)",
+     "data_anuncio": "2026-11-23",
+     "titulo": "As conversas do ChatGPT passam para o GPT-6.2 nos planos pagos",
+     "lead": "O modelo das conversas do ChatGPT mudou nos planos pagos. Segundo a OpenAI, segue melhor instruções longas, pesquisa melhor na web e lê melhor imagens.",
+     "etiquetas": [
+      "chatgpt",
+      "pesquisa",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "Preciso de escolher [o quê, por exemplo: um hotel no Porto para duas noites, 12 a 14 de março] e quero que compares opções reais, pesquisando na web. Critérios, por ordem de importância: 1) [critério, por exemplo: até 120 € por noite]; 2) [critério: a menos de 15 minutos a pé de X]; 3) [critério: cancelamento gratuito]. Apresenta no máximo cinco opções numa tabela, com uma coluna por critério e a ligação da página de onde tiraste cada dado. Se uma opção falhar um critério, mostra-a à mesma e assinala a falha. Se não encontrares um dado, escreve «não encontrei» em vez de estimares. No fim, recomenda uma e explica em duas frases o que perco com essa escolha.",
+     "url": "/edicoes/010/chatgpt-gpt-6-2-separador-chat-planos-pagos"
+    },
+    {
+     "id": "perplexity",
+     "slug": "perplexity-pro-computer-uso-semanal-incluido",
+     "tipo": "Notícia",
+     "categoria": "Agentes",
+     "produto": "Perplexity Pro – Computer",
+     "data_anuncio": "2026-11-25",
+     "titulo": "O Perplexity Pro passa a incluir uso semanal do Computer, o agente que faz tarefas por ti",
+     "lead": "Quem paga o Perplexity Pro passa a ter todas as semanas uso incluído do Computer, o agente que pesquisa e monta relatórios. Antes, só com créditos.",
+     "etiquetas": [
+      "perplexity",
+      "agentes",
+      "pesquisa",
+      "pago"
+     ],
+     "prompt": "Faz uma comparação de [tipo de serviço, por exemplo: software de faturação certificado para uma empresa de 5 pessoas] disponível em Portugal. Antes de começares, mostra-me o plano em 3 a 5 passos e espera pelo meu «avança». Depois, entrega um relatório de uma página com: uma tabela de até seis opções (preço mensal, o que inclui, limitações), a ligação da página oficial de onde tiraste cada preço e a data em que a consultaste. Usa só os sites oficiais dos fornecedores. Se não encontrares um preço público, escreve «sem preço público». Não cries contas, não preenchas formulários nem contactes ninguém.",
+     "url": "/edicoes/010/perplexity-pro-computer-uso-semanal-incluido"
+    },
+    {
+     "id": "passagens",
+     "slug": "documento-longo-citacoes-primeiro-resposta-depois",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Passagens primeiro, resposta depois",
+     "data_anuncio": "2026-11-30",
+     "titulo": "Num documento longo, pede primeiro as passagens e só depois a resposta",
+     "lead": "Antes de responder, a IA transcreve as passagens do documento em que se vai apoiar e diz onde estão. Ficas com um rasto que consegues conferir.",
+     "etiquetas": [
+      "técnica",
+      "prompt",
+      "documentos",
+      "verificação"
+     ],
+     "prompt": "Usa apenas o material que te dei. Pergunta: [pergunta].\n\nPrimeiro, localiza as passagens relevantes para a pergunta e transcreve-as tal e qual, entre aspas, indicando onde estão (página, secção ou artigo). Depois, responde à pergunta usando só essas passagens e diz, em cada afirmação, em qual te apoias. Se as passagens não chegarem para responder, ou se se contradisserem, diz isso em vez de completares com o que sabes. No fim, indica se há alguma passagem que limite ou contrarie a resposta.",
+     "url": "/edicoes/010/documento-longo-citacoes-primeiro-resposta-depois"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "Compras e contas no Gemini e na Pesquisa (Google, 20 nov.)",
+     "lead": "As novas apps ligadas ao Gemini e à Pesquisa da Google, para compras e finanças pessoais, são só para os Estados Unidos.",
+     "etiquetas": [
+      "gemini",
+      "conectores",
+      "finanças",
+      "só EUA"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "memoria",
+    "url": "/conceitos/memoria",
+    "nome": "Memória",
+    "lead": "Como os assistentes de IA se lembram de ti entre conversas, onde vês o que guardaram e três hábitos para manteres o controlo.",
+    "etiquetas": [
+     "conceito",
+     "privacidade",
      "produtividade"
     ]
    }

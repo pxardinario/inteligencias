@@ -1,0 +1,334 @@
+{
+ "numero": 10,
+ "data": "2026-11-30",
+ "minutos": 8,
+ "pecas": [
+  {
+   "id": "resumo",
+   "slug": "claude-resumo-mensal-como-usas-ia",
+   "tipo": "Notícia",
+   "categoria": "Hábitos",
+   "produto": "Claude – resumo mensal (Reflect)",
+   "data_anuncio": "2026-11-24",
+   "kicker_data": "24 nov.",
+   "titulo": "O Claude já te mostra, mês a mês, como o usas, e dá-te uma ou duas sugestões",
+   "lead": "O resumo mensal do Claude saiu de beta: temas, dias e horas em que mais o usas e uma ou duas sugestões. Está no plano gratuito e podes apagá-lo.",
+   "svg": "<svg viewBox=\"0 0 640 236\" role=\"img\" aria-label=\"Maqueta ilustrativa do resumo mensal do Claude, com dados fictícios. À esquerda, um gráfico de barras com a atividade por dia, o dia mais ativo e a hora de ponta. À direita, a divisão dos temas em percentagem: escrita 45 %, folhas de cálculo 30 %, pesquisa 25 %. Em baixo: o resumo só aparece com a memória ligada e vê-lo não gasta do limite de utilização.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\"><text x=\"20\" y=\"26\">O TEU TEMPO COM O CLAUDE</text><text x=\"340\" y=\"26\">OS TEUS TEMAS</text></g>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"10\" y=\"38\" width=\"300\" height=\"140\" rx=\"8\"/><rect x=\"330\" y=\"38\" width=\"300\" height=\"140\" rx=\"8\"/></g>\n  <text x=\"26\" y=\"62\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\">atividade por dia</text>\n  <rect x=\"30\" y=\"132\" width=\"12\" height=\"18\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"49\" y=\"120\" width=\"12\" height=\"30\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"68\" y=\"138\" width=\"12\" height=\"12\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"87\" y=\"110\" width=\"12\" height=\"40\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"106\" y=\"124\" width=\"12\" height=\"26\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"125\" y=\"142\" width=\"12\" height=\"8\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"144\" y=\"146\" width=\"12\" height=\"4\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"163\" y=\"128\" width=\"12\" height=\"22\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"182\" y=\"116\" width=\"12\" height=\"34\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"201\" y=\"104\" width=\"12\" height=\"46\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"220\" y=\"122\" width=\"12\" height=\"28\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"239\" y=\"136\" width=\"12\" height=\"14\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"258\" y=\"144\" width=\"12\" height=\"6\" rx=\"2\" fill=\"var(--accent)\"/><rect x=\"277\" y=\"147\" width=\"12\" height=\"3\" rx=\"2\" fill=\"var(--accent)\"/>\n  <path d=\"M26 150.5 h268\" stroke=\"var(--line)\" stroke-width=\"1\"/>\n  <text x=\"26\" y=\"168\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\">dia mais ativo: terça · hora de ponta: 10h</text>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\"><text x=\"346\" y=\"68\">Escrita</text><text x=\"346\" y=\"110\">Folhas de cálculo</text><text x=\"346\" y=\"152\">Pesquisa</text></g>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"end\"><text x=\"614\" y=\"68\">45 %</text><text x=\"614\" y=\"110\">30 %</text><text x=\"614\" y=\"152\">25 %</text></g>\n  <g fill=\"var(--accent-soft)\"><rect x=\"346\" y=\"76\" width=\"268\" height=\"8\" rx=\"4\"/><rect x=\"346\" y=\"118\" width=\"268\" height=\"8\" rx=\"4\"/><rect x=\"346\" y=\"160\" width=\"268\" height=\"8\" rx=\"4\"/></g>\n  <g fill=\"var(--accent)\"><rect x=\"346\" y=\"76\" width=\"121\" height=\"8\" rx=\"4\"/><rect x=\"346\" y=\"118\" width=\"80\" height=\"8\" rx=\"4\"/><rect x=\"346\" y=\"160\" width=\"67\" height=\"8\" rx=\"4\"/></g>\n  <text x=\"320\" y=\"206\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\">Só aparece com a memória ligada. Abrir o resumo não gasta do limite de utilização.</text>\n  <text x=\"320\" y=\"226\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Dados fictícios.</text>\n</svg>",
+   "legenda": "Maqueta ilustrativa com dados fictícios, a partir da descrição da Anthropic. Não é uma captura de ecrã.",
+   "o_que_e": "A Anthropic anunciou a 24 de novembro que o resumo mensal do Claude (a função «Reflect») deixou de estar em beta nos planos Free, Pro, Max e Ultra, na web, na app para computador e nas apps para telemóvel. É uma página que te mostra como usaste o Claude no último mês, ou nos últimos 3, 6 ou 12 meses: um parágrafo de abertura, o dia mais ativo, a hora de ponta, o total de conversas, um gráfico da atividade por dia e a divisão dos temas em percentagem. Junta notas sobre os hábitos que estão a funcionar e uma ou duas sugestões, organizadas em quatro competências a que a Anthropic chama delegação, descrição, discernimento e diligência. Com a saída de beta chegam duas novidades: o resumo passa a poder incluir as sessões do Claude Code e as tarefas do Claude Cowork que correm na nuvem, e passas a poder apagar os resumos guardados. Na web e no computador está em «Settings» › «Wellbeing» › «Reflect» › «View»; no telemóvel, no menu, tocas na tua fotografia ou iniciais e depois em «Reflect». Nos planos pagos podes definir um objetivo, e o Claude agenda pontos de situação.",
+   "porque": "Quase ninguém sabe dizer para que usa de facto a IA, nem se a usa bem. O resumo dá-te uma base para decidir: se metade do teu uso é reescrever emails, vale a pena guardares um prompt afinado para isso; se quase tudo acontece às dez da noite, talvez queiras rever o hábito. Segundo a ajuda da Anthropic, abrir o resumo não gasta do teu limite de utilização, e ele só é gerado quando o abres. Três coisas a saber. O resumo depende da memória (vê o conceito do dia): só aparece com «Generate memory from chats» ligado, e não tem um interruptor próprio; para o desligares, desligas a memória. As conversas em modo incógnito ficam de fora, tal como o trabalho que corre só no teu computador. E apagar os resumos («Delete stored reflections», no fundo da página) remove-os de todos os dispositivos e não se desfaz, mas não apaga as conversas. Não existe nos planos Team e Enterprise.",
+   "passos": [
+    "Confirma que a memória está ligada: «Settings» › «Your Claude» (ou «Settings» › «Memory», na disposição antiga).",
+    "Abre «Settings» › «Wellbeing» e, em «Reflect», escolhe «View» (na disposição antiga, «Settings» › «Reflect»). No telemóvel: menu › a tua fotografia ou iniciais › «Reflect».",
+    "Lê as sugestões e escolhe uma para aplicar este mês. Para ires mais fundo, usa o prompt abaixo numa conversa nova."
+   ],
+   "prompt_titulo": "Prompt · transformar o resumo num plano para o mês",
+   "prompt": "Vou colar o resumo de como usei um assistente de IA no último mês. A partir dele: 1) diz-me quais são as duas tarefas que mais repito e que compensava transformar num prompt guardado ou num projeto; 2) aponta uma tarefa em que eu provavelmente esteja a confiar demasiado na resposta sem a verificar; 3) propõe um único hábito concreto para o próximo mês, com a forma de eu saber se o cumpri. Sê direto e não me elogies.\n\n[cola aqui o resumo]",
+   "nota": {
+    "tipo": "Atenção",
+    "texto": "o resumo não tem interruptor próprio: só deixas de o ter se desligares a memória do Claude. A distribuição é gradual, por isso pode ainda não aparecer na tua conta."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "Claude na web, no computador, iOS e Android (iOS 26 ou posterior)",
+     null
+    ],
+    [
+     "Custo",
+     "Free, Pro, Max e Ultra; objetivos só nos pagos. Não existe em Team e Enterprise",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim: em todas as regiões onde há Claude, segundo a Anthropic",
+     "ok"
+    ],
+    [
+     "Estado",
+     "Fora de beta desde 24 nov.; a chegar aos poucos",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Anthropic, notas de versão do Claude (24 nov.)",
+     "https://support.claude.com/en/articles/12138966-release-notes"
+    ],
+    [
+     "Anthropic, ajuda: See your monthly recap",
+     "https://support.claude.com/en/articles/15672559-see-your-monthly-recap"
+    ]
+   ],
+   "etiquetas": [
+    "claude",
+    "produtividade",
+    "privacidade",
+    "grátis"
+   ]
+  },
+  {
+   "id": "gpt62",
+   "slug": "chatgpt-gpt-6-2-separador-chat-planos-pagos",
+   "tipo": "Notícia",
+   "categoria": "Assistentes",
+   "produto": "ChatGPT (GPT-6.2 no separador Chat)",
+   "data_anuncio": "2026-11-23",
+   "kicker_data": "23 nov.",
+   "titulo": "As conversas do ChatGPT passam para o GPT-6.2 nos planos pagos",
+   "lead": "O modelo das conversas do ChatGPT mudou nos planos pagos. Segundo a OpenAI, segue melhor instruções longas, pesquisa melhor na web e lê melhor imagens.",
+   "svg": "<svg viewBox=\"0 0 640 232\" role=\"img\" aria-label=\"Tabela de disponibilidade do GPT-6.2 no separador Chat do ChatGPT, segundo a OpenAI. Plus, Pro e Business: a chegar desde 23 de novembro. Enterprise: depende do administrador. Free e Go: não mencionados no anúncio. Os separadores Work e Codex não mudam.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\"><text x=\"26\" y=\"26\">PLANO</text><text x=\"250\" y=\"26\">GPT-6.2 NO SEPARADOR CHAT</text></g>\n  <rect x=\"10\" y=\"38\" width=\"620\" height=\"144\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <g stroke=\"var(--line)\" stroke-width=\"1\"><path d=\"M10 86.5 h620\"/><path d=\"M10 134.5 h620\"/><path d=\"M230.5 38 v144\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"14\" fill=\"var(--ink)\"><text x=\"26\" y=\"67\">Plus, Pro, Business</text><text x=\"26\" y=\"115\">Enterprise</text><text x=\"26\" y=\"163\">Free e Go</text></g>\n  <g><circle cx=\"256\" cy=\"62\" r=\"6\" fill=\"var(--ok)\"/><circle cx=\"256\" cy=\"110\" r=\"6\" fill=\"var(--warn)\"/><circle cx=\"256\" cy=\"158\" r=\"6\" fill=\"var(--no)\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\"><text x=\"274\" y=\"67\">a chegar aos poucos desde 23 nov.</text><text x=\"274\" y=\"115\">depende das definições do administrador</text><text x=\"274\" y=\"163\">não mencionados no anúncio</text></g>\n  <text x=\"320\" y=\"210\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Os modelos dos separadores Work e Codex não mudam com esta atualização.</text>\n</svg>",
+   "legenda": "Tabela feita a partir das notas de versão da OpenAI de 23 de novembro. Não é uma captura de ecrã.",
+   "o_que_e": "A OpenAI começou a 23 de novembro a pôr o GPT-6.2 no separador Chat do ChatGPT, nos planos Plus, Pro, Business e Enterprise (neste último, depende do que o administrador permitir). É uma versão do GPT-6.2 Sol afinada para a conversa do dia a dia. Segundo a OpenAI, lida melhor com pedidos complexos que exigem seguir instruções detalhadas ou procurar informação na web, responde melhor a perguntas sobre as imagens que lhe mostras e percebe melhor quando deve propor um seguimento: o exemplo da empresa é perguntares se um produto está em promoção e o ChatGPT oferecer-se para te avisar quando o preço baixar. A atualização aplica-se só ao Chat; os modelos dos separadores Work e Codex ficam como estavam. As notas de versão não referem os planos Free e Go.",
+   "porque": "Não tens de fazer nada para o receber, mas convém saberes que o modelo mudou: respostas a prompts que usas há meses podem sair diferentes, e é boa altura para repetires os teus testes (vê a técnica de testar prompts, na edição 3). As melhorias são afirmações da OpenAI, medidas em testes internos da própria empresa; a forma útil de as avaliares é com uma tarefa tua. A que mais interessa a quem não é técnico é a de seguir instruções detalhadas: se o modelo cumpre melhor uma lista de critérios, compensa escreveres pedidos mais completos de uma vez, em vez de corrigires resposta a resposta. Numa comparação com pesquisa na web, continua a pedir a ligação de cada dado e a confirmar preços e datas na página original: pesquisar melhor não é o mesmo que nunca errar.",
+   "passos": [
+    "Abre o ChatGPT, no separador Chat, com uma conta Plus, Pro ou Business. A distribuição é gradual: pode ainda não ter chegado à tua conta.",
+    "Pega num pedido com vários critérios que costumes fazer e usa o prompt abaixo, com a pesquisa na web ligada.",
+    "Confere se cada critério foi cumprido e abre as ligações dos dados que vais usar para decidir."
+   ],
+   "prompt_titulo": "Prompt · comparar opções com critérios e fontes",
+   "prompt": "Preciso de escolher [o quê, por exemplo: um hotel no Porto para duas noites, 12 a 14 de março] e quero que compares opções reais, pesquisando na web. Critérios, por ordem de importância: 1) [critério, por exemplo: até 120 € por noite]; 2) [critério: a menos de 15 minutos a pé de X]; 3) [critério: cancelamento gratuito]. Apresenta no máximo cinco opções numa tabela, com uma coluna por critério e a ligação da página de onde tiraste cada dado. Se uma opção falhar um critério, mostra-a à mesma e assinala a falha. Se não encontrares um dado, escreve «não encontrei» em vez de estimares. No fim, recomenda uma e explica em duas frases o que perco com essa escolha.",
+   "nota": {
+    "tipo": "Por confirmar",
+    "texto": "a OpenAI não diz se nem quando o GPT-6.2 chega aos planos Free e Go, nem quando termina a distribuição nos pagos."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "ChatGPT, separador Chat (Work e Codex não mudam)",
+     null
+    ],
+    [
+     "Custo",
+     "Planos pagos: Plus, Pro, Business e Enterprise",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Distribuição global, segundo a OpenAI",
+     "ok"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 23 nov.",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "OpenAI, notas de versão do ChatGPT: GPT-6.2, now in the chat tab (23 nov.)",
+     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ]
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "pesquisa",
+    "pago",
+    "prompt"
+   ]
+  },
+  {
+   "id": "perplexity",
+   "slug": "perplexity-pro-computer-uso-semanal-incluido",
+   "tipo": "Notícia",
+   "categoria": "Agentes",
+   "produto": "Perplexity Pro – Computer",
+   "data_anuncio": "2026-11-25",
+   "kicker_data": "25 nov.",
+   "titulo": "O Perplexity Pro passa a incluir uso semanal do Computer, o agente que faz tarefas por ti",
+   "lead": "Quem paga o Perplexity Pro passa a ter todas as semanas uso incluído do Computer, o agente que pesquisa e monta relatórios. Antes, só com créditos.",
+   "svg": "<svg viewBox=\"0 0 640 236\" role=\"img\" aria-label=\"Esquema da ordem de consumo no Perplexity Pro: uma tarefa do Computer gasta primeiro o uso semanal incluído, em esforço Light; quando acaba, gasta créditos, se os tiveres; sem créditos e com o recarregamento automático desligado, a tarefa para. A semana começa na tua primeira tarefa e renova sete dias depois; o que sobra não acumula.\">\n  <defs><marker id=\"a103\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"105\" y=\"26\">1. USO INCLUÍDO</text><text x=\"320\" y=\"26\">2. CRÉDITOS</text><text x=\"535\" y=\"26\">3. SEM NADA</text></g>\n  <rect x=\"20\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"235\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\"/><rect x=\"450\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"105\" y=\"66\">contador semanal,</text><text x=\"105\" y=\"84\">gasto primeiro;</text><text x=\"105\" y=\"102\">só esforço «Light»</text><text x=\"320\" y=\"74\">se os tiveres na conta:</text><text x=\"320\" y=\"92\">pagos à parte</text><text x=\"535\" y=\"74\">a tarefa para até</text><text x=\"535\" y=\"92\">comprares ou renovar</text></g>\n  <g stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\"><path d=\"M190 83 h41\" marker-end=\"url(#a103)\"/><path d=\"M405 83 h41\" marker-end=\"url(#a103)\"/></g>\n  <rect x=\"20\" y=\"150\" width=\"600\" height=\"70\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"320\" y=\"178\">A semana começa na tua primeira tarefa e renova sete dias depois.</text><text x=\"320\" y=\"200\">O que sobra não passa para a semana seguinte. Recarregamento automático: desligado por omissão.</text></g>\n</svg>",
+   "legenda": "Esquema ilustrativo das regras descritas pela Perplexity. Não é uma captura de ecrã.",
+   "o_que_e": "A Perplexity anunciou a 25 de novembro que o plano Pro passa a incluir uso semanal do Computer. O Computer é o agente da empresa: em vez de só responder, executa tarefas em segundo plano, como pesquisar em várias fontes ao mesmo tempo, comparar concorrentes, montar um relatório ou uma apresentação e, se ligares as tuas apps (Gmail, Outlook, Slack, Notion e outras), trabalhar com o que lá está. Até agora, o Pro não trazia uso do Computer: era preciso comprar créditos. O uso incluído aparece como um contador semanal, e não como saldo, em «Settings» › «Usage and credits», na secção «Included in Pro», com a percentagem que resta e a data em que renova. A semana começa na tua primeira tarefa e renova sete dias depois; o que não usares não acumula. O Computer gasta primeiro o uso incluído e só depois os créditos que tiveres; sem créditos e com o recarregamento automático desligado (é assim por omissão), a tarefa para.",
+   "porque": "Para quem já paga o Pro, é a forma de experimentar um agente sem gastar mais: uma pesquisa de mercado, uma comparação de fornecedores, um resumo semanal de notícias do setor. Há limites a conhecer. O uso incluído corre as tarefas só no nível de esforço «Light», o mais baixo (a escala vai até «Ultra»); os outros níveis exigem créditos na conta. A Perplexity não diz quanto vale o contador semanal, por isso só vais perceber ao usar. Aplica-se aos planos Pro pagos: os Pro promocionais ou não pagos mantêm os créditos que já tinham, tal como o Max e o Enterprise. E um agente com acesso às tuas apps pede cuidado: a ajuda da Perplexity avisa que o Computer não desfaz as alterações que já fez nas apps ligadas e recomenda, em trabalhos com vários passos, pedir primeiro um plano ou dividir o trabalho em tarefas pequenas. Começa por tarefas de pesquisa, sem apps ligadas (vê a técnica da edição 8).",
+   "passos": [
+    "No Perplexity, abre «Settings» › «Usage and credits» e confirma que tens a secção «Included in Pro». Deixa o recarregamento automático desligado.",
+    "Abre o Computer e dá-lhe uma tarefa de pesquisa fechada, com o prompt abaixo, sem ligares nenhuma app.",
+    "No fim, vê quanto desceu o contador: fica a saber quantas tarefas destas cabem na tua semana."
+   ],
+   "prompt_titulo": "Prompt · primeira tarefa para o Computer: comparar fornecedores",
+   "prompt": "Faz uma comparação de [tipo de serviço, por exemplo: software de faturação certificado para uma empresa de 5 pessoas] disponível em Portugal. Antes de começares, mostra-me o plano em 3 a 5 passos e espera pelo meu «avança». Depois, entrega um relatório de uma página com: uma tabela de até seis opções (preço mensal, o que inclui, limitações), a ligação da página oficial de onde tiraste cada preço e a data em que a consultaste. Usa só os sites oficiais dos fornecedores. Se não encontrares um preço público, escreve «sem preço público». Não cries contas, não preenchas formulários nem contactes ninguém.",
+   "nota": {
+    "tipo": "Atenção",
+    "texto": "o Computer não desfaz o que já tiver alterado nas apps ligadas. A Perplexity não indica quanto uso semanal está incluído, nem o preço, nem os países abrangidos."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "Perplexity Computer, no computador e no telemóvel",
+     null
+    ],
+    [
+     "Custo",
+     "Incluído nos planos Pro pagos; acima de «Light», créditos à parte",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Não há exclusão anunciada",
+     "warn"
+    ],
+    [
+     "Estado",
+     "Disponível desde 25 nov.",
+     "ok"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Perplexity, Perplexity Pro now includes weekly Computer usage (25 nov.)",
+     "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage"
+    ],
+    [
+     "Perplexity, ajuda: What is Computer?",
+     "https://www.perplexity.ai/help-center/en/articles/13837784-what-is-computer"
+    ]
+   ],
+   "etiquetas": [
+    "perplexity",
+    "agentes",
+    "pesquisa",
+    "pago"
+   ]
+  },
+  {
+   "id": "passagens",
+   "slug": "documento-longo-citacoes-primeiro-resposta-depois",
+   "tipo": "Técnica",
+   "categoria": "Técnica",
+   "produto": "Passagens primeiro, resposta depois",
+   "data_anuncio": "2026-11-30",
+   "kicker_data": "método",
+   "titulo": "Num documento longo, pede primeiro as passagens e só depois a resposta",
+   "lead": "Antes de responder, a IA transcreve as passagens do documento em que se vai apoiar e diz onde estão. Ficas com um rasto que consegues conferir.",
+   "svg": "<svg viewBox=\"0 0 640 226\" role=\"img\" aria-label=\"Esquema da técnica em três passos: dás o material e a pergunta; a IA transcreve primeiro as passagens relevantes e diz onde estão; só depois responde, usando apenas essas passagens. No fim, conferes as citações no documento original.\">\n  <defs><marker id=\"a104\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"105\" y=\"26\">1. MATERIAL</text><text x=\"320\" y=\"26\">2. PASSAGENS</text><text x=\"535\" y=\"26\">3. RESPOSTA</text></g>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"20\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\"/><rect x=\"450\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\"/></g>\n  <rect x=\"235\" y=\"38\" width=\"170\" height=\"90\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"105\" y=\"74\">o documento</text><text x=\"105\" y=\"92\">e a tua pergunta</text><text x=\"320\" y=\"66\">citações exatas</text><text x=\"320\" y=\"84\">e onde estão</text><text x=\"320\" y=\"102\">(página, secção)</text><text x=\"535\" y=\"74\">só com base</text><text x=\"535\" y=\"92\">nessas passagens</text></g>\n  <g stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\"><path d=\"M190 83 h41\" marker-end=\"url(#a104)\"/><path d=\"M405 83 h41\" marker-end=\"url(#a104)\"/><path d=\"M535 128 v34 h-430 v-30\" marker-end=\"url(#a104)\"/></g>\n  <text x=\"320\" y=\"182\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">conferes as citações no original</text>\n  <text x=\"320\" y=\"212\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Funciona em qualquer assistente de IA.</text>\n</svg>",
+   "legenda": "Esquema do método, sem resultados reais.",
+   "o_que_e": "Dás um relatório de 80 páginas a um assistente, fazes uma pergunta e recebes uma resposta que soa bem. O problema vem a seguir: encontrar a frase do documento que a sustenta. O método inverte a ordem. Pedes à IA que comece por localizar e transcrever as passagens relevantes para a pergunta, com a indicação de onde estão (página, secção ou artigo), e que só depois responda, usando apenas essas passagens. Se o documento não tiver a resposta, a instrução é dizê-lo. A ideia tem fonte: num teste publicado em 2023, a Anthropic pôs o Claude a responder a perguntas sobre um documento público longo e concluiu que pedir primeiro as citações relevantes melhorava as respostas em todas as comparações diretas que fez, embora o efeito variasse conforme a zona do documento onde estava a resposta. A newsletter The Neuron recuperou a técnica a 30 de novembro; adaptámo-la e acrescentámos a verificação final.",
+   "porque": "Ganhas duas coisas. A resposta fica presa ao texto: é mais difícil o modelo completar com o que «costuma ser verdade» quando tem de mostrar primeiro em que se apoia. E a verificação fica rápida: em vez de releres o documento, procuras três ou quatro frases. Serve para contratos, regulamentos, atas, relatórios e contas, e para perguntas como «qual é o prazo de denúncia?» ou «o que ficou decidido sobre o orçamento?». Dois cuidados. A IA pode citar mal, ou escolher uma passagem que não sustenta bem a conclusão; por isso o terceiro passo não é opcional. E uma citação certa não garante que não haja, noutra página, uma exceção que a contraria: em decisões com peso, pergunta também «há alguma passagem que contradiga ou limite esta resposta?». A Anthropic recomenda pôr as instruções no fim do pedido, depois do documento.",
+   "passos": [
+    "Anexa ou cola o documento e escreve a pergunta o mais concreta que conseguires.",
+    "Cola o prompt abaixo depois do documento. Lê primeiro as passagens e só depois a resposta.",
+    "Procura cada citação no original (Ctrl+F com três ou quatro palavras). Se não a encontrares tal e qual, não uses a resposta."
+   ],
+   "prompt_titulo": "Prompt · passagens primeiro, resposta depois",
+   "prompt": "Usa apenas o material que te dei. Pergunta: [pergunta].\n\nPrimeiro, localiza as passagens relevantes para a pergunta e transcreve-as tal e qual, entre aspas, indicando onde estão (página, secção ou artigo). Depois, responde à pergunta usando só essas passagens e diz, em cada afirmação, em qual te apoias. Se as passagens não chegarem para responder, ou se se contradisserem, diz isso em vez de completares com o que sabes. No fim, indica se há alguma passagem que limite ou contrarie a resposta.",
+   "nota": null,
+   "ficha": [
+    [
+     "Onde",
+     "Qualquer assistente de IA que aceite documentos (ChatGPT, Gemini, Claude, Copilot…)",
+     null
+    ],
+    [
+     "Custo",
+     "Gratuito",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim",
+     "ok"
+    ],
+    [
+     "Estado",
+     "Método, não depende de produto",
+     "ok"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Anthropic, Prompt engineering for Claude's long context window (2023)",
+     "https://www.anthropic.com/news/prompting-long-context"
+    ],
+    [
+     "The Neuron, 30 nov. (AI Skill of the Day)",
+     "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem"
+    ]
+   ],
+   "etiquetas": [
+    "técnica",
+    "prompt",
+    "documentos",
+    "verificação"
+   ]
+  }
+ ],
+ "fica_de_fora": {
+  "titulo": "Compras e contas no Gemini e na Pesquisa (Google, 20 nov.)",
+  "texto": "A Google está a lançar novas «Connected Apps» para a Pesquisa e a app Gemini: encomendas de supermercado (Albertsons, Safeway, Shaw's e Target), consulta da classificação de crédito e de empréstimos pessoais (Experian) e cálculo de impostos e reembolsos (H&R Block). Para as próximas semanas ficam a Angi e a Thumbtack, para encontrar profissionais de serviços para a casa. O anúncio fala apenas dos Estados Unidos: não há referência a outros países nem data para a Europa.",
+  "lead": "As novas apps ligadas ao Gemini e à Pesquisa da Google, para compras e finanças pessoais, são só para os Estados Unidos.",
+  "fonte": [
+   "Google, Get your year-end tasks done with new Connected Apps (20 nov.)",
+   "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
+  ],
+  "etiquetas": [
+   "gemini",
+   "conectores",
+   "finanças",
+   "só EUA"
+  ]
+ },
+ "conceito": {
+  "nome": "Memória",
+  "slug": "memoria",
+  "sub": "o que o assistente guarda sobre ti de uma conversa para a outra",
+  "liga": "liga à peça 01",
+  "lead": "Como os assistentes de IA se lembram de ti entre conversas, onde vês o que guardaram e três hábitos para manteres o controlo.",
+  "intro": "Um modelo de linguagem, por si, não se lembra de nada: cada conversa começa do zero, e só conta o que cabe na janela de contexto (o conceito da edição 5). A memória é uma função que os assistentes acrescentaram por cima do modelo: guardam informação sobre ti e sobre o teu trabalho, tirada das conversas anteriores, e juntam-na discretamente a cada conversa nova. É por isso que o assistente já sabe a tua profissão, o tom que preferes ou o projeto em que andas, sem teres de repetir.",
+  "svg": "<svg viewBox=\"0 0 640 236\" role=\"img\" aria-label=\"Esquema da memória de um assistente de IA. As conversas antigas alimentam uma memória, que é um resumo do que o assistente sabe sobre ti; essa memória entra em cada conversa nova. Uma conversa temporária ou em modo incógnito não entra na memória. Podes ver, corrigir e apagar o que lá está.\">\n  <defs><marker id=\"ah10\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"currentColor\" opacity=\".8\" text-anchor=\"middle\"><text x=\"95\" y=\"26\">CONVERSAS ANTIGAS</text><text x=\"320\" y=\"26\">MEMÓRIA</text><text x=\"545\" y=\"26\">CONVERSA NOVA</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"20\" y=\"40\" width=\"150\" height=\"26\" rx=\"6\"/><rect x=\"20\" y=\"72\" width=\"150\" height=\"26\" rx=\"6\"/><rect x=\"20\" y=\"104\" width=\"150\" height=\"26\" rx=\"6\"/><rect x=\"470\" y=\"50\" width=\"150\" height=\"70\" rx=\"8\"/></g>\n  <rect x=\"235\" y=\"40\" width=\"170\" height=\"90\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"95\" y=\"58\">orçamento de março</text><text x=\"95\" y=\"90\">email ao cliente</text><text x=\"95\" y=\"122\">plano de férias</text></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"320\" y=\"68\">resumo do que</text><text x=\"320\" y=\"86\">o assistente sabe</text><text x=\"320\" y=\"104\">sobre ti</text><text x=\"545\" y=\"80\">já começa com</text><text x=\"545\" y=\"98\">esse contexto</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M174 85 h57\" marker-end=\"url(#ah10)\"/><path d=\"M409 85 h57\" marker-end=\"url(#ah10)\"/></g>\n  <rect x=\"20\" y=\"160\" width=\"150\" height=\"26\" rx=\"6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n  <text x=\"95\" y=\"178\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\" text-anchor=\"middle\">conversa temporária</text>\n  <text x=\"186\" y=\"178\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\">não entra na memória</text>\n  <text x=\"20\" y=\"216\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\" opacity=\".8\">Esquema simplificado: cada assistente guarda e usa a memória à sua maneira.</text>\n</svg>",
+  "corpo": "Há, em geral, duas formas. Numa, o assistente guarda factos soltos, porque lhe pediste («lembra-te de que escrevo em português de Portugal») ou porque os achou úteis. Na outra, consulta ou resume as conversas antigas. O ChatGPT separa as duas, «saved memories» e «reference chat history», e, segundo a OpenAI, apagar uma conversa não apaga a memória que saiu dela. O Claude gera memória a partir das conversas, organizada por temas que podes ler, editar ou apagar, e a Anthropic diz o mesmo: apagar a conversa não remove a entrada de memória. O resumo mensal da peça 01 é construído sobre esta função, e por isso só existe com a memória ligada. A memória poupa tempo, mas tem dois custos: guarda dados teus que talvez não quisesses lá ter, e pode trazer para uma conversa contexto antigo ou errado, que influencia a resposta sem dares por isso.",
+  "habitos": [
+   [
+    "Lê o que lá está:",
+    "de vez em quando, abre a memória (no ChatGPT, «Settings» › «Personalization» › «Memory»; no Claude, «Settings» › «Your Claude» › «Manage») e corrige ou apaga o que estiver errado ou desatualizado."
+   ],
+   [
+    "Usa a conversa temporária:",
+    "para assuntos sensíveis ou pontuais, abre uma conversa em modo incógnito (Claude) ou temporária (ChatGPT). Nenhuma cria memórias; no ChatGPT, escolhe a opção «Unpersonalized» antes de começares, para também não usar as que já existem."
+   ],
+   [
+    "Desconfia do contexto invisível:",
+    "se uma resposta assumir algo que não disseste, pergunta «o que sabes sobre mim que usaste aqui?» e corrige. Para uma opinião neutra, usa uma conversa sem memória."
+   ]
+  ],
+  "aprofundar": [
+   [
+    "OpenAI, Memory FAQ",
+    "https://help.openai.com/en/articles/8590148-memory-faq"
+   ],
+   [
+    "Anthropic, Use Claude's chat search and memory",
+    "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+   ],
+   [
+    "Anthropic, Use incognito chats",
+    "https://support.claude.com/en/articles/12260368-use-incognito-chats"
+   ]
+  ],
+  "etiquetas": [
+   "conceito",
+   "privacidade",
+   "produtividade"
+  ]
+ }
+}
