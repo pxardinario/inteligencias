@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-11-30T14:02:40+00:00",
+ "gerado": "2026-12-03T14:04:26+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -903,6 +903,113 @@
      "conceito",
      "privacidade",
      "produtividade"
+    ]
+   }
+  },
+  {
+   "numero": 11,
+   "data": "2026-12-03",
+   "url": "/edicoes/011",
+   "pecas": [
+    {
+     "id": "tradutor",
+     "slug": "google-tradutor-traducao-ao-vivo-auscultadores",
+     "tipo": "Notícia",
+     "categoria": "Tradução",
+     "produto": "Google Tradutor (tradução ao vivo)",
+     "data_anuncio": "2026-12-02",
+     "titulo": "A tradução ao vivo do Google Tradutor fica mais rápida e passa a funcionar com quaisquer auscultadores",
+     "lead": "A Google pôs um modelo novo na tradução ao vivo do Tradutor: começa a traduzir em quase metade do tempo e funciona com quaisquer auscultadores, no Android e no iPhone.",
+     "etiquetas": [
+      "gemini",
+      "tradução",
+      "voz",
+      "grátis",
+      "prompt"
+     ],
+     "prompt": "Vou ter uma reunião com [tipo de interlocutor] que fala [idioma], sobre [tema], e vou usar tradução automática por voz. Prepara-me um glossário com os 15 termos técnicos, siglas e expressões que mais provavelmente vão aparecer, numa tabela com: termo em português de Portugal, tradução em [idioma] e uma nota quando houver risco de confusão (falsos amigos, termos com dois sentidos). No fim, sugere três frases curtas para eu confirmar números, datas e preços durante a conversa.",
+     "url": "/edicoes/011/google-tradutor-traducao-ao-vivo-auscultadores"
+    },
+    {
+     "id": "relogio",
+     "slug": "claude-apple-watch-conversas-voz",
+     "tipo": "Notícia",
+     "categoria": "Voz",
+     "produto": "Claude para Apple Watch",
+     "data_anuncio": "2026-12-01",
+     "titulo": "O Claude chega ao Apple Watch: conversas por voz a partir do pulso, em todos os planos",
+     "lead": "Falas com o Claude no relógio, numa conversa nova ou numa recente, mesmo sem o iPhone por perto se o relógio tiver Wi-Fi ou rede. Em todos os planos, incluindo o gratuito.",
+     "etiquetas": [
+      "claude",
+      "voz",
+      "produtividade",
+      "grátis",
+      "prompt"
+     ],
+     "prompt": "Estou a caminho de uma reunião e só te consigo ouvir. Responde sempre em português de Portugal, em três frases no máximo, sem listas longas. Ajuda-me a preparar a reunião com [cliente] sobre [tema]: diz-me as três perguntas que devo fazer e o ponto em que devo ter mais cuidado. Se precisares de mais informação, pergunta uma coisa de cada vez.",
+     "url": "/edicoes/011/claude-apple-watch-conversas-voz"
+    },
+    {
+     "id": "meet",
+     "slug": "google-meet-aviso-gravacao-notas-ia",
+     "tipo": "Notícia",
+     "categoria": "Reuniões",
+     "produto": "Google Meet (aviso de captura)",
+     "data_anuncio": "2026-12-02",
+     "titulo": "O Google Meet passa a avisar, num só sinal, quando a reunião está a ser gravada, transcrita ou resumida por IA",
+     "lead": "No Meet na web, um único aviso aparece sempre que alguém grava, transcreve ou põe a IA a tomar notas, e mostra também as apps de terceiros que estão a ouvir.",
+     "etiquetas": [
+      "google meet",
+      "reuniões",
+      "privacidade",
+      "transparência",
+      "prompt"
+     ],
+     "prompt": "Escreve um parágrafo curto, em português de Portugal, num tom profissional e simples, para pôr no convite de uma reunião em que vou usar [gravação / transcrição / notas automáticas com IA]. Deve dizer: o que vai ser registado, para que vai servir, quem fica com acesso e durante quanto tempo, e que qualquer participante pode pedir para pararmos o registo numa parte da reunião. Sem linguagem jurídica e com 70 palavras no máximo.",
+     "url": "/edicoes/011/google-meet-aviso-gravacao-notas-ia"
+    },
+    {
+     "id": "titulos",
+     "slug": "documentos-titulos-reais-ia-le-melhor",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Títulos verdadeiros nos documentos",
+     "data_anuncio": "2026-12-03",
+     "titulo": "Usa títulos a sério nos teus documentos: é assim que a IA os encontra e os lê bem",
+     "lead": "Texto a negrito parece um título, mas para a IA é um parágrafo como os outros. Com estilos de título verdadeiros e nomes claros, as respostas sobre os teus documentos melhoram.",
+     "etiquetas": [
+      "técnica",
+      "documentos",
+      "pesquisa",
+      "qualidade"
+     ],
+     "prompt": "Vou colar um documento de trabalho. Não reescrevas o texto. Faz só isto: 1) lista as frases que parecem funcionar como títulos, incluindo texto a negrito ou isolado; 2) propõe uma estrutura com dois níveis (Título 1 e Título 2) em que cada título diga, em poucas palavras, o que a secção contém, como «Prazos de pagamento a fornecedores» em vez de «Enquadramento»; 3) assinala as secções que misturam dois assuntos e deviam ser divididas. Apresenta o resultado como um índice, com a primeira frase de cada secção para eu a localizar.\n\n[documento]",
+     "url": "/edicoes/011/documentos-titulos-reais-ia-le-melhor"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "Vozes com sotaque local no Gemini (Google, 2 dez.)",
+     "lead": "As novas vozes do Gemini com sotaque local incluem o português do Brasil, mas não o de Portugal.",
+     "etiquetas": [
+      "gemini",
+      "voz",
+      "português"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "fragmentacao",
+    "url": "/conceitos/fragmentacao",
+    "nome": "Fragmentação",
+    "lead": "Porque é que a IA parte os documentos grandes em pedaços, o que isso muda nas respostas e três hábitos para lhe dares documentos fáceis de partir.",
+    "etiquetas": [
+     "conceito",
+     "documentos",
+     "pesquisa",
+     "qualidade"
     ]
    }
   }
