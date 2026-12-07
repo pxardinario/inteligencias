@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-12-03T14:04:26+00:00",
+ "gerado": "2026-12-07T13:59:57+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -1009,6 +1009,112 @@
      "conceito",
      "documentos",
      "pesquisa",
+     "qualidade"
+    ]
+   }
+  },
+  {
+   "numero": 12,
+   "data": "2026-12-07",
+   "url": "/edicoes/012",
+   "pecas": [
+    {
+     "id": "design",
+     "slug": "claude-design-site-fecha-mover-projetos",
+     "tipo": "Notícia",
+     "categoria": "Design",
+     "produto": "Claude Design",
+     "data_anuncio": "2026-12-01",
+     "titulo": "O site do Claude Design fecha a 14 de dezembro: move ou exporta os teus projetos até lá",
+     "lead": "O Claude Design passou para dentro do Claude e o site separado fecha a 14 de dezembro. Os projetos podem mudar; as conversas e os comentários, não.",
+     "etiquetas": [
+      "claude",
+      "marca",
+      "apresentações",
+      "grátis",
+      "prompt"
+     ],
+     "prompt": "Preciso de um folheto de uma página, em formato A4, para apresentar [serviço ou produto] a [público]. Objetivo: que a pessoa [ação que queres, por exemplo marcar uma reunião]. Usa apenas a informação abaixo e não inventes números, clientes nem testemunhos; onde faltar informação, deixa um espaço marcado «POR PREENCHER». Tom sóbrio, em português de Portugal. Antes de desenhares, mostra-me a estrutura em cinco linhas e espera que eu confirme.\n\n[informação sobre o serviço]",
+     "url": "/edicoes/012/claude-design-site-fecha-mover-projetos"
+    },
+    {
+     "id": "dots",
+     "slug": "chatgpt-dots-chegam-europa-planos-pagos",
+     "tipo": "Notícia",
+     "categoria": "Agentes",
+     "produto": "ChatGPT – dots",
+     "data_anuncio": "2026-12-02",
+     "titulo": "Os dots do ChatGPT chegam à Europa: assistentes que continuam a trabalhar entre conversas",
+     "lead": "Os dots do ChatGPT, assistentes que vigiam o email e a agenda e preparam tarefas sem lhes pedires, passam a estar disponíveis no espaço europeu, em planos pagos.",
+     "etiquetas": [
+      "chatgpt",
+      "agentes",
+      "automação",
+      "pago",
+      "privacidade"
+     ],
+     "prompt": "Quero que acompanhes o meu calendário de trabalho. Em cada dia útil, às 8h30, envia-me um resumo com: 1) as reuniões do dia, por ordem; 2) conflitos ou reuniões seguidas sem intervalo; 3) reuniões sem ordem de trabalhos ou sem ligação para a chamada. Regras: não aceites, não recuses e não alteres nenhum evento; não envies mensagens a ninguém em meu nome; se achares que devo responder a alguém, escreve o rascunho e mostra-mo primeiro. Responde sempre em português de Portugal e em menos de dez linhas.",
+     "url": "/edicoes/012/chatgpt-dots-chegam-europa-planos-pagos"
+    },
+    {
+     "id": "notetaker",
+     "slug": "notion-notetaker-transcreve-resume-reunioes",
+     "tipo": "Notícia",
+     "categoria": "Reuniões",
+     "produto": "Notion Notetaker",
+     "data_anuncio": "2026-12-01",
+     "titulo": "O Notion apresenta o Notetaker: transcreve a reunião e deixa o resumo ao lado das tarefas",
+     "lead": "O Notion Notetaker transcreve as tuas reuniões no Zoom, no Meet ou no Teams, sem bot na chamada, e guarda o resumo e as ações numa página. Só nos planos Business e Enterprise.",
+     "etiquetas": [
+      "notion",
+      "reuniões",
+      "produtividade",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "A partir das notas e da transcrição desta reunião, escreve um email de seguimento para os participantes, em português de Portugal, com menos de 150 palavras. Estrutura: 1) decisões tomadas; 2) ações, cada uma com responsável e data, só se tiverem sido ditas na reunião; 3) pontos que ficaram em aberto. Não inventes responsáveis nem prazos: onde não tiverem sido definidos, escreve «por definir». No fim, fora do email, lista as passagens da transcrição em que tiveste dúvidas sobre quem falou ou sobre um número.",
+     "url": "/edicoes/012/notion-notetaker-transcreve-resume-reunioes"
+    },
+    {
+     "id": "exemplos",
+     "slug": "mostrar-exemplos-a-ia-prompt-com-exemplos",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Exemplos no prompt",
+     "data_anuncio": "2026-12-07",
+     "titulo": "Em vez de descreveres o que queres, mostra dois ou três exemplos",
+     "lead": "«Mais claro» ou «mais profissional» querem dizer coisas diferentes para cada pessoa. Dois ou três exemplos teus mostram à IA o tom, o tamanho e o detalhe que esperas.",
+     "etiquetas": [
+      "técnica",
+      "prompt",
+      "escrita",
+      "qualidade"
+     ],
+     "prompt": "Vou mostrar-te exemplos do resultado que quero e, depois, um texto novo. Usa os exemplos para aprenderes o tom, o tamanho das frases e o nível de detalhe; não copies o conteúdo nem o número de parágrafos. Reescreve o texto novo para [público], em português de Portugal. Mantém todos os factos, números e datas. Se alguma coisa no texto novo for ambígua, não preenchas a lacuna: assinala-a no fim, numa lista «Dúvidas».\n\n<exemplo>\nAntes: [texto original 1]\nDepois: [a tua versão 1]\n</exemplo>\n\n<exemplo>\nAntes: [texto original 2]\nDepois: [a tua versão 2]\n</exemplo>\n\nTexto novo: [texto]",
+     "url": "/edicoes/012/mostrar-exemplos-a-ia-prompt-com-exemplos"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "Resumos em vídeo das reuniões no Google Meet (Google, 3 dez.)",
+     "lead": "O Google Meet passa a criar resumos em vídeo das reuniões, mas, no lançamento, só para reuniões em inglês.",
+     "etiquetas": [
+      "google meet",
+      "reuniões",
+      "vídeo"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "fine-tuning",
+    "url": "/conceitos/fine-tuning",
+    "nome": "Fine-tuning",
+    "lead": "O que é o fine-tuning, em que difere de dar exemplos no prompt e três hábitos para não o confundires com o que os assistentes fazem com os teus documentos.",
+    "etiquetas": [
+     "conceito",
+     "prompt",
      "qualidade"
     ]
    }
