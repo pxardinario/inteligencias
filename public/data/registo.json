@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-12-07T13:59:57+00:00",
+ "gerado": "2026-12-10T14:03:27+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -1116,6 +1116,95 @@
      "conceito",
      "prompt",
      "qualidade"
+    ]
+   }
+  },
+  {
+   "numero": 13,
+   "data": "2026-12-10",
+   "url": "/edicoes/013",
+   "pecas": [
+    {
+     "id": "meetpt",
+     "slug": "google-meet-notas-transcricao-portugues-portugal",
+     "tipo": "Notícia",
+     "categoria": "Reuniões",
+     "produto": "Google Meet – notas e transcrições",
+     "data_anuncio": "2026-12-08",
+     "titulo": "O Google Meet passa a tirar notas e a transcrever reuniões em português de Portugal",
+     "lead": "As notas automáticas e as transcrições do Google Meet passam de 8 para 25 línguas, e o português de Portugal entra na lista. Chega aos poucos nas próximas duas semanas.",
+     "etiquetas": [
+      "google meet",
+      "reuniões",
+      "português",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "Vou colar duas coisas da mesma reunião: as notas automáticas e a transcrição completa. Compara-as e responde em português de Portugal, em três listas: 1) decisões e números que aparecem nas notas, cada um com a frase da transcrição que o confirma; 2) afirmações das notas que não encontras na transcrição ou que a transcrição contradiz; 3) nomes próprios, valores e datas que parecem mal transcritos. Não corrijas nada por tua conta: assinala e eu decido.\n\nNotas: [cola aqui]\n\nTranscrição: [cola aqui]",
+     "url": "/edicoes/013/google-meet-notas-transcricao-portugues-portugal"
+    },
+    {
+     "id": "muse",
+     "slug": "meta-muse-agente-pessoal-chega-uniao-europeia",
+     "tipo": "Notícia",
+     "categoria": "Agentes",
+     "produto": "Meta Muse",
+     "data_anuncio": "2026-12-07",
+     "titulo": "O Muse, o agente pessoal da Meta, chega à União Europeia",
+     "lead": "Ficou de fora na edição 9 por ser só para o Reino Unido. Desde 7 de dezembro, o Muse está na UE para maiores de 18 anos, gratuito na maior parte dos usos.",
+     "etiquetas": [
+      "meta",
+      "agentes",
+      "grátis",
+      "privacidade",
+      "prompt"
+     ],
+     "prompt": "Ajuda-me a preparar uma deslocação de trabalho a [cidade], de [data] a [data], com reuniões em [morada ou zona]. Quero três opções de transporte e três de alojamento a menos de 20 minutos a pé das reuniões, com preço total, condições de cancelamento e ligação para a página oficial. Regras: não reserves, não pagues e não envies mensagens a ninguém; não inicies sessão em nenhum site. Se te faltar informação, pergunta-me antes de assumires. Responde em português de Portugal, numa tabela.",
+     "url": "/edicoes/013/meta-muse-agente-pessoal-chega-uniao-europeia"
+    },
+    {
+     "id": "ensaio",
+     "slug": "ensaio-ia-um-caso-lista-de-correcoes",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Ensaio com lista de correções",
+     "data_anuncio": "2026-12-10",
+     "titulo": "Antes de entregares um lote de trabalho à IA, faz um ensaio com um só caso",
+     "lead": "Quando tens muitas tarefas iguais, põe a IA a fazer só a primeira, corrige-a e transforma as correções numa lista escrita. Só depois avança para o resto.",
+     "etiquetas": [
+      "técnica",
+      "prompt",
+      "qualidade",
+      "revisão",
+      "automação"
+     ],
+     "prompt": "Vou dar-te um trabalho que se repete muitas vezes: [descrição do trabalho, por exemplo resumos de contratos]. Os critérios de um bom resultado são: [critérios]. Faz apenas o primeiro caso, abaixo, e espera pela minha revisão. Depois de eu te dar as correções, transforma-as numa lista numerada de regras curtas e concretas (no máximo dez), escritas para serem coladas em pedidos futuros. Não inventes factos que não estejam no texto; onde faltar informação, escreve «por confirmar». Responde em português de Portugal.\n\nPrimeiro caso: [texto]",
+     "url": "/edicoes/013/ensaio-ia-um-caso-lista-de-correcoes"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "A galeria pública do Claude Explore (Anthropic, 9 dez.)",
+     "lead": "O Claude Explore abre uma galeria pública de artefactos feitos com o Claude, mas essa página não está disponível na União Europeia.",
+     "etiquetas": [
+      "claude",
+      "produtividade",
+      "pago"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "reconhecimento-de-fala",
+    "url": "/conceitos/reconhecimento-de-fala",
+    "nome": "Reconhecimento de fala",
+    "lead": "O que é o reconhecimento de fala, porque é que as notas automáticas herdam os seus erros e três hábitos para confiares nelas sem te enganares.",
+    "etiquetas": [
+     "conceito",
+     "voz",
+     "reuniões",
+     "verificação"
     ]
    }
   }
