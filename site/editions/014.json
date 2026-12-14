@@ -1,0 +1,345 @@
+{
+ "numero": 14,
+ "data": "2026-12-14",
+ "minutos": 9,
+ "pecas": [
+  {
+   "id": "cora",
+   "slug": "canva-cora-assistente-projetos-inteiros",
+   "tipo": "Notícia",
+   "categoria": "Design",
+   "produto": "Canva Cora",
+   "data_anuncio": "2026-12-08",
+   "kicker_data": "8 dez.",
+   "titulo": "O Canva troca o Canva AI pela Cora, um assistente que monta projetos inteiros",
+   "lead": "Pedes uma apresentação ou uma campanha e a Cora monta-a em designs editáveis, com a tua marca. Está a chegar aos poucos, também no plano gratuito.",
+   "svg": "<svg viewBox=\"0 0 640 250\" role=\"img\" aria-label=\"Esquema dos três modos da Cora no Canva. Standard: gasta menos da tua quota de IA, no plano gratuito e nos pagos. Premium: gasta mais, no plano gratuito e nos pagos. Ultra: os modelos mais avançados, gasta mais quota, só nos planos pagos. Todos os modos descontam da mesma quota mensal de IA.\">\n  <defs><marker id=\"a141\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"100\" y=\"26\">STANDARD</text><text x=\"320\" y=\"26\">PREMIUM</text><text x=\"540\" y=\"26\">ULTRA</text></g>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"15\" y=\"38\" width=\"170\" height=\"86\" rx=\"8\"/><rect x=\"235\" y=\"38\" width=\"170\" height=\"86\" rx=\"8\"/></g>\n  <rect x=\"455\" y=\"38\" width=\"170\" height=\"86\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"100\" y=\"70\">pedidos simples,</text><text x=\"100\" y=\"88\">gasta menos quota</text><text x=\"320\" y=\"70\">trabalhos médios,</text><text x=\"320\" y=\"88\">gasta mais quota</text><text x=\"540\" y=\"70\">modelos mais fortes,</text><text x=\"540\" y=\"88\">gasta a maior parte</text></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" text-anchor=\"middle\"><text x=\"100\" y=\"112\" fill=\"var(--ok)\">grátis e pagos</text><text x=\"320\" y=\"112\" fill=\"var(--ok)\">grátis e pagos</text><text x=\"540\" y=\"112\" fill=\"var(--warn)\">só planos pagos</text></g>\n  <path d=\"M40 154 h560\" stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#a141)\"/>\n  <text x=\"320\" y=\"176\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\" text-anchor=\"middle\">mais capacidade, mais consumo da quota mensal de IA</text>\n  <text x=\"320\" y=\"210\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Os três modos descontam da mesma quota; o Canva não publicou os números.</text>\n  <text x=\"320\" y=\"230\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo a partir da informação do Canva de 8 dez.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo dos três modos da Cora. Não é uma captura de ecrã.",
+   "o_que_e": "O Canva anunciou a 8 de dezembro a Cora, o assistente de IA que substitui o Canva AI. Em vez de várias ferramentas separadas, há um só assistente a quem descreves o trabalho numa conversa: uma apresentação, uma série de publicações para redes sociais, um email, um pequeno site ou um vídeo. A Cora monta o resultado como designs normais do Canva, que podes editar à mão como qualquer outro. Enquanto escreves o pedido, aparecem modelos feitos por pessoas que podes escolher ou combinar como ponto de partida. Segundo o Canva, a Cora pode usar o teu kit de marca, designs que já tens e apps ligadas, como o Gmail ou o Slack, e continua a trabalhar na nuvem mesmo com o computador fechado. Há um seletor com três modos, Standard, Premium e Ultra: quanto mais forte o modo, mais gasta da tua quota mensal de IA, e o Ultra é só para planos pagos. A distribuição é mundial e gradual; se ainda não a vês, o Canva diz que podes entrar numa lista de espera dentro da app.",
+   "porque": "Se fazes materiais de comunicação sem ser designer, a diferença está no ponto de partida: em vez de abrires um modelo e o adaptares peça a peça, descreves o projeto completo e recebes um conjunto coerente para afinar. Uma campanha de lançamento, por exemplo, pode sair numa só conversa em publicação, história e email, com as mesmas cores e o mesmo tom. Dois cuidados. Os modos gastam quota de forma diferente e o Canva não publicou os números, por isso usa o Standard para pedidos simples e guarda os outros para trabalhos maiores. E a ajuda do Canva avisa que a Cora pode errar e que um pedido vago pode mudar mais do que querias: diz exatamente o que pode e o que não pode mexer, e revê textos, datas e preços antes de publicares.",
+   "passos": [
+    "No Canva, procura a Cora no editor ou na página inicial; se ainda não a vês, a tua conta ainda não a recebeu e podes inscrever-te na lista de espera.",
+    "Escolhe o modo Standard para começar e cola o prompt abaixo, com os dados do teu caso; junta o kit de marca se o tiveres.",
+    "Revê cada design à mão antes de publicares, sobretudo textos, datas e preços, e pede alterações a uma peça de cada vez."
+   ],
+   "prompt_titulo": "Prompt · campanha curta com limites claros",
+   "prompt": "Preciso de uma campanha para [produto ou evento], dirigida a [público], em português de Portugal. Cria: 1) uma publicação quadrada para Instagram; 2) uma história vertical; 3) um email curto com assunto e três parágrafos. Usa o meu kit de marca (cores e tipos de letra) e o mesmo tom em todas as peças: [tom, por exemplo próximo e sério]. Informação obrigatória: [data, local, preço, contacto]. Não inventes números, citações nem testemunhos; se te faltar informação, deixa o campo assinalado entre parênteses retos. No fim, lista o que deixaste por preencher.",
+   "nota": {
+    "tipo": "Por confirmar",
+    "texto": "o Canva confirma a Cora nos planos Free e Pro em todo o mundo, mas a sua própria informação não é coerente quanto ao plano Business. As contas Education, Enterprise e Nonprofit ficam de fora, para já. A página do Canva não abriu para a redação; estes pormenores vêm das páginas de ajuda do Canva citadas em pesquisa e de duas fontes independentes."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "Canva, na web e nas apps",
+     null
+    ],
+    [
+     "Custo",
+     "Grátis com quota mensal; modo Ultra só nos planos pagos",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Sim: distribuição mundial",
+     "ok"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 8 dez.; lista de espera",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Canva Newsroom, Meet Cora: your imagination has a new assistant (8 dez.)",
+     "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    ],
+    [
+     "Canva, Ajuda: Get started with Cora",
+     "https://www.canva.com/help/using-cora/"
+    ],
+    [
+     "9to5Mac, Canva introduces Cora, its next-generation AI design agent (8 dez.)",
+     "https://9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent/"
+    ]
+   ],
+   "etiquetas": [
+    "canva",
+    "marketing",
+    "redes sociais",
+    "grátis",
+    "prompt"
+   ]
+  },
+  {
+   "id": "html",
+   "slug": "google-drive-abre-ficheiros-html-paginas",
+   "tipo": "Notícia",
+   "categoria": "Documentos",
+   "produto": "Google Drive e Google Sites – ficheiros HTML",
+   "data_anuncio": "2026-12-10",
+   "kicker_data": "10 dez.",
+   "titulo": "O Google Drive passa a mostrar as páginas HTML que a IA te cria, prontas a partilhar",
+   "lead": "Um ficheiro HTML feito por um assistente de IA abre no Drive como página a funcionar, em vez de código. Partilhas como qualquer ficheiro, e é grátis.",
+   "svg": "<svg viewBox=\"0 0 640 250\" role=\"img\" aria-label=\"Esquema do caminho de um ficheiro HTML. Pedes a um assistente de IA uma página num só ficheiro HTML; carregas o ficheiro no Google Drive, que agora o mostra como página interativa e permite partilhar e comentar; se quiseres, abres o ficheiro no Google Sites como rascunho de site. Imagens, estilos e scripts têm de estar dentro do ficheiro; recursos externos não carregam.\">\n  <defs><marker id=\"a142\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"100\" y=\"26\">1. ASSISTENTE</text><text x=\"320\" y=\"26\">2. GOOGLE DRIVE</text><text x=\"540\" y=\"26\">3. GOOGLE SITES</text></g>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"15\" y=\"38\" width=\"170\" height=\"80\" rx=\"8\"/><rect x=\"455\" y=\"38\" width=\"170\" height=\"80\" rx=\"8\" stroke-dasharray=\"5 4\"/></g>\n  <rect x=\"235\" y=\"38\" width=\"170\" height=\"80\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"100\" y=\"72\">cria a página num</text><text x=\"100\" y=\"90\">só ficheiro .html</text><text x=\"320\" y=\"72\">mostra a página a</text><text x=\"320\" y=\"90\">funcionar; partilhas</text><text x=\"540\" y=\"72\">opcional: rascunho</text><text x=\"540\" y=\"90\">de site para editar</text></g>\n  <g stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\"><path d=\"M185 78 h46\" marker-end=\"url(#a142)\"/><path d=\"M405 78 h46\" marker-end=\"url(#a142)\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\">\n    <circle cx=\"30\" cy=\"152\" r=\"5\" fill=\"var(--ok)\"/><text x=\"44\" y=\"156\">estilos, imagens e scripts dentro do próprio ficheiro: carregam</text>\n    <circle cx=\"30\" cy=\"180\" r=\"5\" fill=\"var(--no)\"/><text x=\"44\" y=\"184\">ficheiros à parte ou recursos externos (fontes, imagens online): não carregam</text>\n  </g>\n  <text x=\"320\" y=\"226\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo a partir dos anúncios da Google de 10 dez.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo do caminho de um ficheiro HTML. Não é uma captura de ecrã.",
+   "o_que_e": "Os assistentes de IA fazem cada vez mais pequenas páginas interativas: uma calculadora de orçamentos, um painel com números, um questionário. Quase sempre saem num ficheiro HTML, o formato das páginas web. Até agora, se carregasses esse ficheiro no Google Drive, vias apenas o código. A Google anunciou a 10 de dezembro que a pré-visualização do Drive na web passa a mostrar a página a funcionar, com botões e gráficos, numa área isolada do resto da conta. Podes partilhá-la e comentá-la com as regras de partilha de sempre. Há um limite importante: tudo o que a página usa, estilos, imagens e scripts, tem de estar dentro do próprio ficheiro; ficheiros à parte e recursos alojados noutros sites não carregam. No mesmo dia, a Google juntou um segundo passo: abres o ficheiro HTML no Google Sites («Edit with Google Sites») e ele passa a rascunho de site, privado, que podes editar e publicar, sem mexer no original. As duas funções são para todas as contas Google, incluindo as pessoais gratuitas, e chegam aos poucos, em até 15 dias.",
+   "porque": "Até aqui, partilhar uma ferramenta feita com IA exigia um link do próprio assistente, que nem sempre funciona para quem não tem conta, ou enviar um ficheiro que o colega tinha de descarregar e abrir no navegador. Agora basta pô-lo numa pasta do Drive que a equipa já usa, com as permissões que já controlas. Serve, por exemplo, para um simulador de preços que mandas a um cliente ou para um resumo interativo de resultados para uma reunião. Dois cuidados. Pede sempre ao assistente uma página num só ficheiro, sem recursos externos, senão parte dela não aparece. E lembra-te de que quem tiver acesso ao ficheiro vê tudo o que lá está, incluindo números que tenham ficado no código: revê antes de partilhar.",
+   "passos": [
+    "Pede ao assistente de IA que usas a página com o prompt abaixo e descarrega o ficheiro .html que ele criar.",
+    "Carrega o ficheiro no Google Drive, abre-o na web para confirmares que tudo aparece e partilha-o como farias com um documento.",
+    "Se quiseres uma versão mais arrumada para publicar, abre o ficheiro no Google Sites («Edit with Google Sites») e trabalha no rascunho."
+   ],
+   "prompt_titulo": "Prompt · página num só ficheiro, pronta para o Drive",
+   "prompt": "Cria uma página web interativa para [objetivo, por exemplo calcular o orçamento de um serviço a partir de três escolhas]. Requisitos: tudo num único ficheiro .html, com o CSS e o JavaScript dentro do próprio ficheiro; sem bibliotecas, tipos de letra nem imagens carregados de outros sites; textos em português de Portugal; números com vírgula decimal e o símbolo € depois do valor. Não incluas dados pessoais nem valores reais que eu não te tenha dado; usa [valores de exemplo] e assinala-os. No fim, diz-me em duas linhas o que a página faz e que valores devo confirmar.",
+   "nota": {
+    "tipo": "Atenção",
+    "texto": "a pré-visualização funciona no Drive na web; a Google não fala das apps de telemóvel. Para abrir no Google Sites, a tua conta tem de ter o Sites ativo e permissão para criar sites, o que numa conta de empresa depende do administrador."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "Google Drive na web; Google Sites",
+     null
+    ],
+    [
+     "Custo",
+     "Grátis, também em contas pessoais",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim: a Google não indica restrições",
+     "ok"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 8 e 10 dez. (até 15 dias)",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Google Workspace Updates, Preview HTML files natively in Google Drive (10 dez.)",
+     "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html"
+    ],
+    [
+     "Google Workspace Updates, Edit HTML files from Google Drive in Google Sites (10 dez.)",
+     "https://workspaceupdates.googleblog.com/2026/12/edit-html-files-from-google-drive-in-google-sites.html"
+    ]
+   ],
+   "etiquetas": [
+    "google drive",
+    "documentos",
+    "produtividade",
+    "grátis",
+    "prompt"
+   ]
+  },
+  {
+   "id": "astra",
+   "slug": "chatgpt-gpt-6-3-astra-analisa-video-audio",
+   "tipo": "Notícia",
+   "categoria": "Vídeo",
+   "produto": "ChatGPT – GPT-6.3 Astra",
+   "data_anuncio": "2026-12-11",
+   "kicker_data": "11 dez.",
+   "titulo": "O ChatGPT passa a ver e ouvir os vídeos e os áudios que lhe envias",
+   "lead": "Com o novo GPT-6.3 Astra, carregas uma gravação e perguntas o que se vê e o que se ouve, sem transcrever antes. Só nos planos pagos, no modo Work.",
+   "svg": "<svg viewBox=\"0 0 640 262\" role=\"img\" aria-label=\"Tabela do que é preciso para analisar vídeo e áudio no ChatGPT com o GPT-6.3 Astra. Planos: Plus, Pro, Business e Enterprise, não no gratuito nem no Go. Onde: no modo Work e no Codex. Vídeo: MP4 ou WebM até 512 MB. Áudio: para já, no modo Work da app de computador. A análise de vídeo não funciona em conversas temporárias.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\"><text x=\"24\" y=\"26\">O QUE PRECISAS</text><text x=\"250\" y=\"26\">VÍDEO E ÁUDIO COM O GPT-6.3 ASTRA</text></g>\n  <rect x=\"12\" y=\"38\" width=\"616\" height=\"170\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <g stroke=\"var(--line)\" stroke-width=\"1\"><path d=\"M12 80 h616\"/><path d=\"M12 122 h616\"/><path d=\"M12 164 h616\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\">\n    <text x=\"24\" y=\"64\" font-weight=\"600\">Plano</text><circle cx=\"256\" cy=\"60\" r=\"5\" fill=\"var(--warn)\"/><text x=\"270\" y=\"64\">Plus, Pro, Business, Enterprise</text>\n    <text x=\"24\" y=\"106\" font-weight=\"600\">Onde</text><circle cx=\"256\" cy=\"102\" r=\"5\" fill=\"var(--warn)\"/><text x=\"270\" y=\"106\">modo Work (e Codex), não o Chat</text>\n    <text x=\"24\" y=\"148\" font-weight=\"600\">Vídeo</text><circle cx=\"256\" cy=\"144\" r=\"5\" fill=\"var(--ok)\"/><text x=\"270\" y=\"148\">MP4 ou WebM, até 512 MB</text>\n    <text x=\"24\" y=\"190\" font-weight=\"600\">Vídeo em conversa temporária</text><circle cx=\"256\" cy=\"186\" r=\"5\" fill=\"var(--no)\"/><text x=\"270\" y=\"190\">não funciona</text>\n  </g>\n  <text x=\"320\" y=\"232\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Áudio: a chegar aos poucos, no modo Work da app de computador.</text>\n  <text x=\"320\" y=\"250\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Tabela a partir das notas de versão da OpenAI de 11 dez.</text>\n</svg>",
+   "legenda": "Tabela a partir das notas de versão da OpenAI de 11 dez. Não é uma captura de ecrã.",
+   "o_que_e": "A OpenAI lançou a 11 de dezembro o GPT-6.3 Astra, o seu novo modelo principal, e com ele duas funções novas: análise de vídeo e de áudio. Até aqui, para perguntares algo sobre uma gravação, precisavas de a transcrever primeiro, e perdias tudo o que não fosse fala. Agora anexas o ficheiro e perguntas diretamente: o que mudou no ecrã antes de um erro aparecer, em que minuto alguém fala de prazos, onde o ruído de fundo torna a conversa difícil de seguir. Segundo a OpenAI, o modelo lê a imagem e o som ao mesmo tempo. Os vídeos têm de estar em MP4 ou WebM, até 512 MB. As duas funções estão no Work, o modo do ChatGPT para tarefas mais longas, e no Codex, não no Chat normal; o áudio, para já, começa numa conversa nova no Work da app de computador. Estão a chegar aos poucos aos planos Plus, Pro, Business e Enterprise; a análise de vídeo não funciona em conversas temporárias.",
+   "porque": "Muito trabalho fica gravado e nunca é revisto: a formação de uma ferramenta nova, uma demonstração a um cliente, uma mensagem de voz comprida. Poder perguntar diretamente à gravação poupa a parte mais chata, que é procurar o minuto certo. Não troques a gravação pela resposta. A própria OpenAI avisa que a análise pode ser incompleta ou errada, que pode olhar só para partes do ficheiro e falhar momentos breves, movimentos rápidos ou texto pequeno, e que tempos, transcrições e nomes de quem fala podem sair errados. Pede sempre o minuto exato de cada resposta e confirma no original o que for importante. E só carregues gravações que tens autorização para partilhar, sobretudo se aparecerem clientes ou colegas.",
+   "passos": [
+    "No ChatGPT, muda para o modo Work e escolhe o GPT-6.3 Astra no seletor de modelos.",
+    "Anexa o vídeo (MP4 ou WebM, até 512 MB) e usa o prompt abaixo; se a gravação for longa, indica o intervalo de tempo que te interessa.",
+    "Abre a gravação nos minutos que a resposta indicar e confirma o que for usar num documento ou decisão."
+   ],
+   "prompt_titulo": "Prompt · perguntas a uma gravação, com minuto exato",
+   "prompt": "Analisa este vídeo, imagem e som. Responde em português de Portugal: 1) resumo em cinco linhas; 2) lista das decisões, números e prazos mencionados, cada um com o minuto e segundo em que aparece; 3) momentos em que o que se vê no ecrã é importante para perceber o que é dito, com o minuto. Se não tiveres a certeza de uma palavra, de um nome ou de um número, escreve [incerto] em vez de adivinhares. Não juntes informação que não esteja na gravação.",
+   "nota": {
+    "tipo": "Por confirmar",
+    "texto": "as notas de versão da OpenAI não falam de restrições na União Europeia; o ChatGPT e os planos pagos estão disponíveis em Portugal. Nas contas de empresa, o acesso pode depender das definições do administrador, e o acesso no Work e no Codex pode ser diferente na mesma conta."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "ChatGPT, modo Work; Codex",
+     null
+    ],
+    [
+     "Custo",
+     "Planos Plus, Pro, Business e Enterprise",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Não indicado pela OpenAI; o ChatGPT está disponível",
+     "warn"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 11 dez.",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "OpenAI, notas de versão do ChatGPT (11 dez.)",
+     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ],
+    [
+     "OpenAI, Ajuda: Video Understanding",
+     "https://help.openai.com/articles/20001708"
+    ],
+    [
+     "OpenAI, Introducing GPT-6.3 Astra (11 dez.)",
+     "https://openai.com/index/introducing-gpt-6-3-astra/"
+    ]
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "vídeo",
+    "voz",
+    "pago",
+    "prompt"
+   ]
+  },
+  {
+   "id": "glossario",
+   "slug": "glossario-da-casa-termos-definidos-ia",
+   "tipo": "Técnica",
+   "categoria": "Técnica",
+   "produto": "Glossário da casa",
+   "data_anuncio": "2026-12-14",
+   "kicker_data": "método",
+   "titulo": "Escreve um glossário da casa para a IA deixar de adivinhar o que as tuas palavras querem dizer",
+   "lead": "Define uma vez, por escrito, o que significam os termos e os números do teu trabalho e guarda isso nas instruções do assistente. As respostas passam a bater certo.",
+   "svg": "<svg viewBox=\"0 0 640 250\" role=\"img\" aria-label=\"Esquema do glossário da casa. Sem glossário, a palavra «cliente ativo» é interpretada de maneiras diferentes em cada conversa e dá números diferentes. Com glossário, escreves uma vez o que cada termo quer dizer, guardas nas instruções do assistente ou num ficheiro, e todas as conversas usam a mesma definição.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"160\" y=\"26\">SEM GLOSSÁRIO</text><text x=\"480\" y=\"26\">COM GLOSSÁRIO</text></g>\n  <rect x=\"15\" y=\"38\" width=\"290\" height=\"140\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <rect x=\"335\" y=\"38\" width=\"290\" height=\"140\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\">\n    <text x=\"32\" y=\"66\" font-weight=\"600\">«Quantos clientes ativos?»</text>\n    <circle cx=\"38\" cy=\"94\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"98\">conversa 1: comprou este ano</text>\n    <circle cx=\"38\" cy=\"122\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"126\">conversa 2: tem contrato aberto</text>\n    <circle cx=\"38\" cy=\"150\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"154\">dois números diferentes</text>\n    <text x=\"352\" y=\"66\" font-weight=\"600\">«Cliente ativo» = definido</text>\n    <circle cx=\"358\" cy=\"94\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"98\">escrito uma vez, por ti</text>\n    <circle cx=\"358\" cy=\"122\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"126\">guardado nas instruções</text>\n    <circle cx=\"358\" cy=\"150\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"154\">o mesmo número sempre</text>\n  </g>\n  <text x=\"320\" y=\"210\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo, com termos e casos fictícios.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo, com termos e casos fictícios.",
+   "o_que_e": "Cada equipa tem palavras com um sentido próprio: «cliente ativo», «proposta fechada», «urgente», «margem». Para ti são óbvias; para um assistente de IA não são, e ele escolhe a interpretação mais provável. Se hoje entender «cliente ativo» como quem comprou este ano e amanhã como quem tem contrato aberto, dá-te dois números diferentes para a mesma pergunta, ambos com ar de certeza. O método é escrever um glossário curto: cada termo, a definição exata, o que conta e o que não conta, e um exemplo. Escreves uma vez e guardas num sítio que o assistente lê sempre, como as instruções personalizadas do ChatGPT, as instruções de um projeto ou um Gem do Gemini, ou num ficheiro que colas no início do pedido. A ideia veio da rubrica de técnicas da newsletter The Code de 13 de dezembro, que a aplicava a métricas de negócio em agentes de programação; aqui fica a versão para quem trabalha com documentos e folhas de cálculo.",
+   "porque": "A maior parte das respostas erradas sobre o teu trabalho não vem de a IA não saber fazer contas, mas de não saber o que querias dizer. Um glossário resolve isso antes de começar, e tem um efeito lateral útil: ao escrevê-lo, descobres que na tua equipa duas pessoas usam a mesma palavra para coisas diferentes. Também é fácil de passar: um colega novo, ou outro assistente, lê o mesmo ficheiro e fica a contar da mesma maneira. Mantém-no curto, com dez a vinte termos, porque um glossário enorme dilui-se nas instruções. Atualiza-o quando uma regra mudar e põe-lhe a data. E não metas lá dados de clientes: são definições, não registos.",
+   "passos": [
+    "Lista os termos e os números que mais usas quando falas com a IA e usa o prompt abaixo para o assistente te ajudar a defini-los, a partir de um documento ou folha teus.",
+    "Corrige as definições à mão, sobretudo o que conta e o que não conta, e escreve uma data no topo.",
+    "Guarda o glossário nas instruções personalizadas ou de projeto do teu assistente, ou num ficheiro que colas no início de cada pedido importante."
+   ],
+   "prompt_titulo": "Prompt · montar o glossário da casa",
+   "prompt": "Quero criar um glossário para usares sempre que te fizer perguntas sobre o meu trabalho, que é [área e função]. Abaixo colo um exemplo de documento ou folha de cálculo que uso. 1) Lista os termos, siglas e números que aparecem e cujo significado pode ser ambíguo. 2) Para cada um, propõe uma definição numa linha, o que conta e o que não conta, e uma pergunta que me ajude a decidir quando não tiveres a certeza. 3) Não inventes regras: se não conseguires deduzir uma definição do material, escreve «a definir». Responde em português de Portugal, numa tabela com as colunas termo, definição, conta, não conta, pergunta.\n\n[cola aqui o documento ou excerto, sem dados pessoais]",
+   "nota": null,
+   "ficha": [
+    [
+     "Onde",
+     "Qualquer assistente de IA (ChatGPT, Gemini, Claude, Copilot…)",
+     null
+    ],
+    [
+     "Custo",
+     "Gratuito",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim",
+     "ok"
+    ],
+    [
+     "Estado",
+     "Método, não depende de produto",
+     "ok"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "OpenAI, Ajuda: ChatGPT Custom Instructions",
+     "https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt"
+    ],
+    [
+     "Google, Ajuda das Apps Gemini: Use Gems in Gemini Apps",
+     "https://support.google.com/gemini/answer/15146780"
+    ]
+   ],
+   "etiquetas": [
+    "técnica",
+    "prompt",
+    "qualidade",
+    "folhas de cálculo"
+   ]
+  }
+ ],
+ "fica_de_fora": {
+  "titulo": "O Claude Duet sai de pré-visualização (Anthropic, 10 dez.)",
+  "texto": "A Anthropic tirou de pré-visualização o Duet, um agente proativo que vai vendo as ferramentas que lhe ligas, como o email e o calendário, e pega em tarefas sem esperar que lhe peças. Segundo a Anthropic, pede autorização antes de ações importantes, como enviar um email ou fazer uma compra, mas pode não perguntar quando corre uma tarefa que tu agendaste. Já não há lista de espera e está no iOS, no Android, no Mac e na web, para os planos Pro, Max, Ultra e Team. Fica de fora porque não está disponível no Espaço Económico Europeu, no Reino Unido nem na Suíça; a Anthropic diz que está a trabalhar para lá chegar, sem data.",
+  "lead": "O Duet, o agente da Anthropic que pega em tarefas sem lhe pedires, chega a mais países, mas não ao Espaço Económico Europeu.",
+  "fonte": [
+   "Anthropic, Claude Duet is out of research preview (10 dez.)",
+   "https://claude.com/changelog/claude-duet-out-of-research-preview"
+  ],
+  "etiquetas": [
+   "claude",
+   "agentes",
+   "pago"
+  ]
+ },
+ "conceito": {
+  "nome": "Prompt de sistema",
+  "slug": "prompt-de-sistema",
+  "sub": "as instruções que o assistente lê antes da tua mensagem",
+  "liga": "liga à peça 04",
+  "lead": "O que é o prompt de sistema, porque pesa em todas as respostas e três hábitos para usares as instruções fixas a teu favor.",
+  "intro": "Quando escreves a um assistente de IA, a tua mensagem não chega sozinha. Antes dela, o modelo recebe um texto que não aparece na conversa: o prompt de sistema. Uma parte é escrita pela empresa que faz o assistente e diz-lhe como se comportar, que ferramentas tem e o que deve recusar. Outra parte pode ser tua: as instruções personalizadas do ChatGPT, as instruções de um projeto, um Gem do Gemini ou um agente que configuras. O modelo lê tudo junto, de cima para baixo, e só depois responde. É aqui que entra o glossário da técnica (peça 04): guardado nas instruções fixas, passa a fazer parte do que o assistente lê em cada conversa.",
+  "svg": "<svg viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Esquema do prompt de sistema. Antes da tua mensagem, o assistente recebe instruções que não aparecem na conversa: as da empresa que o fez e, se as escreveste, as tuas instruções personalizadas ou de projeto. O modelo lê tudo junto e responde. As instruções de sistema pesam em todas as respostas daquela conversa.\">\n  <defs><marker id=\"ah14\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"currentColor\" opacity=\".8\" text-anchor=\"middle\"><text x=\"120\" y=\"26\">O QUE O MODELO LÊ</text><text x=\"400\" y=\"26\">MODELO</text><text x=\"560\" y=\"26\">RESPOSTA</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"15\" y=\"38\" width=\"210\" height=\"44\" rx=\"8\" stroke-dasharray=\"5 4\"/><rect x=\"15\" y=\"92\" width=\"210\" height=\"44\" rx=\"8\"/><rect x=\"15\" y=\"146\" width=\"210\" height=\"44\" rx=\"8\"/><rect x=\"495\" y=\"86\" width=\"130\" height=\"56\" rx=\"8\"/></g>\n  <rect x=\"335\" y=\"86\" width=\"130\" height=\"56\" rx=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"120\" y=\"65\">instruções da empresa</text><text x=\"120\" y=\"119\">as tuas instruções fixas</text><text x=\"120\" y=\"173\">a tua mensagem</text><text x=\"400\" y=\"119\">lê tudo junto</text><text x=\"560\" y=\"119\">responde</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M225 60 C 285 60, 285 104, 331 108\" marker-end=\"url(#ah14)\"/><path d=\"M225 114 h106\" marker-end=\"url(#ah14)\"/><path d=\"M225 168 C 285 168, 285 124, 331 120\" marker-end=\"url(#ah14)\"/><path d=\"M465 114 h26\" marker-end=\"url(#ah14)\"/></g>\n  <text x=\"20\" y=\"222\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\" opacity=\".8\">A tracejado, o que não vês na conversa. Esquema simplificado.</text>\n</svg>",
+  "corpo": "Duas consequências práticas. A primeira é que estas instruções pesam em todas as respostas daquela conversa ou projeto, por isso uma frase mal escrita lá tem mais efeito do que a mesma frase num pedido solto: «sê breve» pode cortar justamente a explicação de que precisavas. A segunda é que ocupam espaço na janela de contexto, de que falámos na edição 5: instruções enormes deixam menos lugar para os teus documentos e diluem-se umas nas outras. Há ainda um limite a ter presente: as instruções não são um cofre. O assistente pode desviar-se delas numa conversa longa, e um texto colado ou uma página aberta podem tentar contrariá-las, a injeção de prompt da edição 8. Por fim, se uma resposta te parecer estranha sem razão aparente, a causa pode estar numa instrução fixa que escreveste há meses e de que já não te lembras.",
+  "habitos": [
+   [
+    "Escreve pouco e concreto:",
+    "nas instruções fixas, põe o que vale para tudo (língua, tom, quem és, o glossário) e deixa o resto para cada pedido. Dez linhas claras valem mais do que duas páginas."
+   ],
+   [
+    "Revê-as de vez em quando:",
+    "abre as instruções personalizadas e de projeto uma vez por mês e apaga o que já não se aplica. Uma regra esquecida continua a mandar."
+   ],
+   [
+    "Não guardes lá segredos:",
+    "as instruções não são um sítio seguro para senhas, dados de clientes ou informação confidencial. Trata-as como qualquer texto que entregas ao assistente."
+   ]
+  ],
+  "aprofundar": [
+   [
+    "OpenAI, Ajuda: ChatGPT Custom Instructions",
+    "https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt"
+   ],
+   [
+    "Anthropic, Prompting best practices",
+    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+   ]
+  ],
+  "etiquetas": [
+   "conceito",
+   "prompt",
+   "qualidade",
+   "privacidade"
+  ]
+ }
+}

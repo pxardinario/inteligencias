@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-12-10T14:03:27+00:00",
+ "gerado": "2026-12-14T14:00:11+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -1205,6 +1205,113 @@
      "voz",
      "reuniões",
      "verificação"
+    ]
+   }
+  },
+  {
+   "numero": 14,
+   "data": "2026-12-14",
+   "url": "/edicoes/014",
+   "pecas": [
+    {
+     "id": "cora",
+     "slug": "canva-cora-assistente-projetos-inteiros",
+     "tipo": "Notícia",
+     "categoria": "Design",
+     "produto": "Canva Cora",
+     "data_anuncio": "2026-12-08",
+     "titulo": "O Canva troca o Canva AI pela Cora, um assistente que monta projetos inteiros",
+     "lead": "Pedes uma apresentação ou uma campanha e a Cora monta-a em designs editáveis, com a tua marca. Está a chegar aos poucos, também no plano gratuito.",
+     "etiquetas": [
+      "canva",
+      "marketing",
+      "redes sociais",
+      "grátis",
+      "prompt"
+     ],
+     "prompt": "Preciso de uma campanha para [produto ou evento], dirigida a [público], em português de Portugal. Cria: 1) uma publicação quadrada para Instagram; 2) uma história vertical; 3) um email curto com assunto e três parágrafos. Usa o meu kit de marca (cores e tipos de letra) e o mesmo tom em todas as peças: [tom, por exemplo próximo e sério]. Informação obrigatória: [data, local, preço, contacto]. Não inventes números, citações nem testemunhos; se te faltar informação, deixa o campo assinalado entre parênteses retos. No fim, lista o que deixaste por preencher.",
+     "url": "/edicoes/014/canva-cora-assistente-projetos-inteiros"
+    },
+    {
+     "id": "html",
+     "slug": "google-drive-abre-ficheiros-html-paginas",
+     "tipo": "Notícia",
+     "categoria": "Documentos",
+     "produto": "Google Drive e Google Sites – ficheiros HTML",
+     "data_anuncio": "2026-12-10",
+     "titulo": "O Google Drive passa a mostrar as páginas HTML que a IA te cria, prontas a partilhar",
+     "lead": "Um ficheiro HTML feito por um assistente de IA abre no Drive como página a funcionar, em vez de código. Partilhas como qualquer ficheiro, e é grátis.",
+     "etiquetas": [
+      "google drive",
+      "documentos",
+      "produtividade",
+      "grátis",
+      "prompt"
+     ],
+     "prompt": "Cria uma página web interativa para [objetivo, por exemplo calcular o orçamento de um serviço a partir de três escolhas]. Requisitos: tudo num único ficheiro .html, com o CSS e o JavaScript dentro do próprio ficheiro; sem bibliotecas, tipos de letra nem imagens carregados de outros sites; textos em português de Portugal; números com vírgula decimal e o símbolo € depois do valor. Não incluas dados pessoais nem valores reais que eu não te tenha dado; usa [valores de exemplo] e assinala-os. No fim, diz-me em duas linhas o que a página faz e que valores devo confirmar.",
+     "url": "/edicoes/014/google-drive-abre-ficheiros-html-paginas"
+    },
+    {
+     "id": "astra",
+     "slug": "chatgpt-gpt-6-3-astra-analisa-video-audio",
+     "tipo": "Notícia",
+     "categoria": "Vídeo",
+     "produto": "ChatGPT – GPT-6.3 Astra",
+     "data_anuncio": "2026-12-11",
+     "titulo": "O ChatGPT passa a ver e ouvir os vídeos e os áudios que lhe envias",
+     "lead": "Com o novo GPT-6.3 Astra, carregas uma gravação e perguntas o que se vê e o que se ouve, sem transcrever antes. Só nos planos pagos, no modo Work.",
+     "etiquetas": [
+      "chatgpt",
+      "vídeo",
+      "voz",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "Analisa este vídeo, imagem e som. Responde em português de Portugal: 1) resumo em cinco linhas; 2) lista das decisões, números e prazos mencionados, cada um com o minuto e segundo em que aparece; 3) momentos em que o que se vê no ecrã é importante para perceber o que é dito, com o minuto. Se não tiveres a certeza de uma palavra, de um nome ou de um número, escreve [incerto] em vez de adivinhares. Não juntes informação que não esteja na gravação.",
+     "url": "/edicoes/014/chatgpt-gpt-6-3-astra-analisa-video-audio"
+    },
+    {
+     "id": "glossario",
+     "slug": "glossario-da-casa-termos-definidos-ia",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Glossário da casa",
+     "data_anuncio": "2026-12-14",
+     "titulo": "Escreve um glossário da casa para a IA deixar de adivinhar o que as tuas palavras querem dizer",
+     "lead": "Define uma vez, por escrito, o que significam os termos e os números do teu trabalho e guarda isso nas instruções do assistente. As respostas passam a bater certo.",
+     "etiquetas": [
+      "técnica",
+      "prompt",
+      "qualidade",
+      "folhas de cálculo"
+     ],
+     "prompt": "Quero criar um glossário para usares sempre que te fizer perguntas sobre o meu trabalho, que é [área e função]. Abaixo colo um exemplo de documento ou folha de cálculo que uso. 1) Lista os termos, siglas e números que aparecem e cujo significado pode ser ambíguo. 2) Para cada um, propõe uma definição numa linha, o que conta e o que não conta, e uma pergunta que me ajude a decidir quando não tiveres a certeza. 3) Não inventes regras: se não conseguires deduzir uma definição do material, escreve «a definir». Responde em português de Portugal, numa tabela com as colunas termo, definição, conta, não conta, pergunta.\n\n[cola aqui o documento ou excerto, sem dados pessoais]",
+     "url": "/edicoes/014/glossario-da-casa-termos-definidos-ia"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "O Claude Duet sai de pré-visualização (Anthropic, 10 dez.)",
+     "lead": "O Duet, o agente da Anthropic que pega em tarefas sem lhe pedires, chega a mais países, mas não ao Espaço Económico Europeu.",
+     "etiquetas": [
+      "claude",
+      "agentes",
+      "pago"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "prompt-de-sistema",
+    "url": "/conceitos/prompt-de-sistema",
+    "nome": "Prompt de sistema",
+    "lead": "O que é o prompt de sistema, porque pesa em todas as respostas e três hábitos para usares as instruções fixas a teu favor.",
+    "etiquetas": [
+     "conceito",
+     "prompt",
+     "qualidade",
+     "privacidade"
     ]
    }
   }
