@@ -1,0 +1,353 @@
+{
+ "numero": 15,
+ "data": "2026-12-17",
+ "minutos": 10,
+ "pecas": [
+  {
+   "id": "juntos",
+   "slug": "chatgpt-junta-chat-work-uma-conversa",
+   "tipo": "Notícia",
+   "categoria": "Assistentes",
+   "produto": "ChatGPT – Chat e Work juntos",
+   "data_anuncio": "2026-12-14",
+   "kicker_data": "14 dez.",
+   "titulo": "O ChatGPT junta o Chat e o Work numa só conversa, e passa a escolher sozinho quanto «pensa»",
+   "lead": "No Plus, Pro e Business acabam os dois separadores: a mesma conversa responde depressa ou sobe de nível. O texto no Instant não gasta do teu limite.",
+   "svg": "<svg viewBox=\"0 0 640 262\" role=\"img\" aria-label=\"Tabela do que muda no ChatGPT com a junção do Chat e do Work. No nível Instant, as conversas de texto não contam para o limite de uso e servem para perguntas rápidas. Acima do Instant, o uso conta para o limite partilhado com o Codex; a partir do nível Medium, o ChatGPT pode criar ficheiros, diapositivos e sites e usar o navegador incorporado. O ChatGPT pode subir de nível sozinho; se a opção te aparecer, desligas isso em Definições, Geral, Higher Intelligence.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\"><text x=\"24\" y=\"26\">NÍVEL</text><text x=\"170\" y=\"26\">O QUE FAZ</text><text x=\"452\" y=\"26\">LIMITE DE USO</text></g>\n  <rect x=\"12\" y=\"38\" width=\"616\" height=\"128\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <path d=\"M12 102 h616\" stroke=\"var(--line)\" stroke-width=\"1\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\">\n    <text x=\"24\" y=\"66\" font-weight=\"600\">Instant</text><text x=\"24\" y=\"84\" fill=\"var(--muted)\" font-size=\"12\">onde começas</text>\n    <text x=\"170\" y=\"66\">perguntas rápidas, texto,</text><text x=\"170\" y=\"84\">pesquisa na web, ficheiros</text>\n    <circle cx=\"458\" cy=\"70\" r=\"5\" fill=\"var(--ok)\"/><text x=\"472\" y=\"74\">texto não conta</text>\n    <text x=\"24\" y=\"130\" font-weight=\"600\">Acima do Instant</text><text x=\"24\" y=\"148\" fill=\"var(--muted)\" font-size=\"12\">sobe sozinho ou por ti</text>\n    <text x=\"170\" y=\"130\">a partir do Medium: ficheiros,</text><text x=\"170\" y=\"148\">diapositivos, sites e navegador</text>\n    <circle cx=\"458\" cy=\"134\" r=\"5\" fill=\"var(--warn)\"/><text x=\"472\" y=\"138\">conta para o limite</text>\n  </g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\"><text x=\"24\" y=\"194\">Para decidires tu: Definições → Geral → desliga «Higher Intelligence», se a opção te aparecer.</text></g>\n  <text x=\"320\" y=\"226\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">O limite é partilhado com o Codex; a OpenAI não indica os números.</text>\n  <text x=\"320\" y=\"246\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Tabela a partir das páginas de ajuda da OpenAI de 14 dez.</text>\n</svg>",
+   "legenda": "Tabela a partir das páginas de ajuda da OpenAI. Não é uma captura de ecrã.",
+   "o_que_e": "Desde 14 de dezembro, a OpenAI está a retirar os separadores Chat e Work do ChatGPT nos planos Plus, Pro e Business. Passa a haver uma só conversa, na web, no telemóvel e na app de computador. Começas sempre no Instant, o nível de resposta rápida. Quando o pedido é mais complexo, o ChatGPT sobe sozinho para um nível de raciocínio mais alto, ou propõe fazê-lo, e mostra na conversa que modelo e que nível está a usar. A partir do nível Medium ganha as ferramentas que estavam no Work: cria e edita ficheiros, faz diapositivos, monta sites e usa um navegador incorporado para agir na web. Podes escolher o nível à mão, num controlo deslizante que abre ao tocares no nome do modelo, na caixa de mensagem. Muda também a conta do uso: o ChatGPT e o Codex passam a partilhar um só limite. As conversas de texto no Instant continuam ilimitadas e não descontam, mesmo com pesquisa na web ou ficheiros; raciocínio mais alto, modelos avançados, voz, imagens e relatórios de pesquisa aprofundada descontam.",
+   "porque": "Deixas de ter de decidir, antes de escrever, em que separador o pedido cabe. Em troca, convém saberes quando o nível sobe, porque é aí que o limite se gasta: no Plus e no Business Standard há um limite de cinco horas e outro semanal, no Pro e no Business Premium só o semanal, e a OpenAI não indica os números. Se preferires ser tu a mandar, desliga a opção «Higher Intelligence» nas definições, se ela te aparecer: o ChatGPT continua a sugerir ações, mas só avança quando disseres. Outro cuidado: no nível alto o assistente pode agir, por exemplo no navegador, e parar uma tarefa pode não desfazer o que já foi feito. Isto é um seguimento da edição 14: o passo «muda para o modo Work», que demos para analisar vídeo e áudio, deixa de existir onde a junção já chegou; a OpenAI não diz como fica essa análise depois da mudança.",
+   "passos": [
+    "Abre uma conversa nova e toca no nome do modelo, na caixa de mensagem, para veres o controlo deslizante e os níveis que o teu plano tem.",
+    "Em Definições → Uso, vê quanto te resta e quando o limite recomeça; se quiseres decidir tu quando o nível sobe, desliga «Higher Intelligence» em Definições → Geral, se a opção te aparecer.",
+    "Usa o prompt abaixo nos pedidos em que só queres um plano: o ChatGPT fica no texto e tu decides se vale a pena subir de nível."
+   ],
+   "prompt_titulo": "Prompt · primeiro o plano, sem executar",
+   "prompt": "Não executes nada ainda: não cries ficheiros, não abras o navegador e não mudes de nível de raciocínio. Quero [resultado, por exemplo uma apresentação de 8 diapositivos sobre os resultados do trimestre]. Diz-me, em português de Portugal e em poucas linhas: 1) os passos que darias; 2) que ficheiros ou páginas precisarias de abrir ou criar; 3) que ações não se podem desfazer; 4) o que te falta saber para começar. Espera pela minha confirmação antes de avançar.",
+   "nota": {
+    "tipo": "Por confirmar",
+    "texto": "as páginas da OpenAI não falam de restrições na União Europeia e não incluem os planos Free e Go na junção. A opção «Higher Intelligence» pode não existir em todas as contas; nesse caso, escolhes o nível à mão no controlo deslizante. No Plus, a mudança está a chegar aos poucos; no Enterprise é uma versão beta que depende do administrador. Os níveis que vês dependem do plano e, nas contas de empresa, das permissões do espaço de trabalho."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "ChatGPT na web, no telemóvel e no computador",
+     null
+    ],
+    [
+     "Custo",
+     "Planos Plus, Pro e Business; Enterprise em beta",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Não indicado pela OpenAI; o ChatGPT está disponível",
+     "warn"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 14 dez.",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "OpenAI, notas de versão do ChatGPT (14 dez.)",
+     "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    ],
+    [
+     "OpenAI, Ajuda: Bringing Chat and Work together in ChatGPT",
+     "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt"
+    ],
+    [
+     "OpenAI, Ajuda: Choosing a model in ChatGPT",
+     "https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"
+    ]
+   ],
+   "etiquetas": [
+    "chatgpt",
+    "agentes",
+    "produtividade",
+    "pago",
+    "prompt"
+   ]
+  },
+  {
+   "id": "nano",
+   "slug": "gemini-nano-banana-3-editar-parte-imagem",
+   "tipo": "Notícia",
+   "categoria": "Imagem",
+   "produto": "App Gemini – Nano Banana 3",
+   "data_anuncio": "2026-12-08",
+   "kicker_data": "8 dez.",
+   "titulo": "O Gemini passa a editar só uma parte da imagem: muda uma cor, um tipo de letra ou um fundo sem mexer no resto",
+   "lead": "Com o Nano Banana 3, selecionas um objeto, recoloris com o código da tua cor, apagas o que está a mais ou tiras o fundo. Está na app Gemini, também sem pagar.",
+   "svg": "<svg viewBox=\"0 0 640 262\" role=\"img\" aria-label=\"Esquema da edição por objeto no Gemini com o Nano Banana 3. De um lado, uma imagem com três elementos: produto, texto e fundo. Selecionas um deles e escolhes uma ação: recolorir com um código de cor, mudar o tipo de letra de um texto, apagar, ou extrair com fundo transparente. Os outros elementos ficam como estavam.\">\n  <defs><marker id=\"a151\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"125\" y=\"26\">1. A TUA IMAGEM</text><text x=\"445\" y=\"26\">2. O QUE PODES FAZER AO ELEMENTO</text></g>\n  <rect x=\"15\" y=\"38\" width=\"220\" height=\"170\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <rect x=\"35\" y=\"56\" width=\"180\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <rect x=\"35\" y=\"102\" width=\"180\" height=\"40\" rx=\"6\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"2\"/>\n  <rect x=\"35\" y=\"154\" width=\"180\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"125\" y=\"78\">texto do cartaz</text><text x=\"125\" y=\"127\" font-weight=\"600\">produto (selecionado)</text><text x=\"125\" y=\"176\">fundo</text></g>\n  <path d=\"M235 122 h56\" stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#a151)\"/>\n  <rect x=\"295\" y=\"38\" width=\"330\" height=\"170\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\">\n    <circle cx=\"316\" cy=\"66\" r=\"5\" fill=\"var(--accent)\"/><text x=\"330\" y=\"70\">recolorir, com o código exato da cor</text>\n    <circle cx=\"316\" cy=\"100\" r=\"5\" fill=\"var(--accent)\"/><text x=\"330\" y=\"104\">mudar o tipo de letra de um texto</text>\n    <circle cx=\"316\" cy=\"134\" r=\"5\" fill=\"var(--accent)\"/><text x=\"330\" y=\"138\">apagar o que está a mais</text>\n    <circle cx=\"316\" cy=\"168\" r=\"5\" fill=\"var(--accent)\"/><text x=\"330\" y=\"172\">extrair com fundo transparente</text>\n    <text x=\"316\" y=\"196\" font-size=\"12\" fill=\"var(--muted)\">O resto da imagem fica como estava.</text>\n  </g>\n  <text x=\"320\" y=\"238\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo a partir dos anúncios da Google de 8 dez.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo da edição por objeto. Não é uma captura de ecrã.",
+   "o_que_e": "A Google lançou a 8 de dezembro o Nano Banana 3, o seu novo modelo de imagem, e com ele uma área de imagens redesenhada na app Gemini (gemini.google.com/images). A novidade prática é a edição por objeto: o Gemini reconhece os elementos de uma imagem e deixa-te selecionar um, com um toque, um rabisco ou uma descrição, para o alterar sem tocar no resto. Segundo a Google, podes recolorir um objeto com um código de cor exato, mudar o tipo de letra de um texto dizendo o nome, apagar o que está a mais, redimensionar e extrair um elemento com fundo transparente. Há também estilos reutilizáveis: guardas imagens de referência, cores e tipos de letra num estilo com nome, aplicas esse estilo a um pedido escrevendo @ e o nome, e podes partilhá-lo. Cada pedido dá até quatro imagens, dez nos planos Google AI Pro e Ultra. Todas as imagens criadas ou editadas levam a marca de água invisível SynthID e credenciais de conteúdo C2PA, que as identificam como feitas com IA.",
+   "porque": "Até aqui, pedir a uma IA «muda só o preço» era arriscado: muitas vezes voltava uma imagem parecida, mas com o produto, a luz ou as letras ligeiramente diferentes. Editar por objeto resolve o caso mais comum de quem faz materiais sem ser designer: atualizar a data e o preço de um cartaz que já funciona, acertar a cor de uma embalagem com a cor da marca, recortar um produto para o usar noutro fundo. Dois cuidados. Não alteres o produto em si: se o anúncio mostrar uma cor ou um acabamento que não vendes, o cliente recebe uma coisa diferente da que viu. E confirma sempre o texto letra a letra depois de cada edição, sobretudo preços, datas e acentos. A Google diz que todos os utilizadores com 18 anos ou mais têm acesso, com limites que variam conforme o plano e que não publica.",
+   "passos": [
+    "Abre gemini.google.com/images com a tua conta Google e carrega a imagem que queres corrigir, ou cria uma nova.",
+    "Seleciona o elemento a alterar e pede uma única mudança de cada vez, com o prompt abaixo; para cores, usa o código hexadecimal da tua marca.",
+    "Compara com o original antes de descarregares e, se fizeres muitos materiais, guarda as cores, os tipos de letra e uma imagem de referência num estilo para reutilizar com @."
+   ],
+   "prompt_titulo": "Prompt · uma alteração, e só essa",
+   "prompt": "Nesta imagem, altera apenas [elemento, por exemplo a caixa do produto / o texto do preço]. Alteração: [por exemplo, muda a cor para #1F4E79 / escreve «12,50 €» em vez de «14,00 €», com o mesmo tipo de letra e o mesmo tamanho]. Não mudes mais nada: mantém o enquadramento, a luz, o fundo, os outros textos e o aspeto do produto exatamente como estão. Se não conseguires fazer a alteração sem mexer noutros elementos, diz-me antes de gerar a imagem.",
+   "nota": {
+    "tipo": "Atenção",
+    "texto": "a Google fala de um lançamento em todo o mundo e diz que as funções variam conforme o produto. Descreve a mudança do tipo de letra, mas não confirma, para a app Gemini, a troca das palavras de um texto: podes pedi-la por descrição, e confirma o resultado letra a letra. Dentro do Docs, do Slides e do Drive, o Nano Banana 3 exige um plano Google AI Pro ou Ultra, ou certos planos Workspace. Editar imagens no Gemini é só para maiores de 18 anos. A marca de água SynthID não se vê, mas fica na imagem."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "App Gemini (gemini.google.com/images)",
+     null
+    ],
+    [
+     "Custo",
+     "Grátis com limites não publicados; mais nos planos pagos",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim: onde a app Gemini está disponível",
+     "warn"
+    ],
+    [
+     "Estado",
+     "A chegar aos poucos desde 8 dez.",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Google, Introducing Nano Banana 3 and a fresh new image experience in Gemini (8 dez.)",
+     "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    ],
+    [
+     "Google, Nano Banana 3 brings precise creative control to your images (8 dez.)",
+     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ],
+    [
+     "Google, Ajuda das Apps Gemini: Generate and edit images with Gemini Apps",
+     "https://support.google.com/gemini/answer/14286560"
+    ]
+   ],
+   "etiquetas": [
+    "gemini",
+    "imagem",
+    "marca",
+    "marketing",
+    "grátis"
+   ]
+  },
+  {
+   "id": "widgets",
+   "slug": "claude-widgets-ecra-principal-telemovel",
+   "tipo": "Notícia",
+   "categoria": "Telemóvel",
+   "produto": "Claude – widgets no ecrã principal",
+   "data_anuncio": "2026-12-14",
+   "kicker_data": "14 dez.",
+   "titulo": "O Claude passa a criar widgets à medida para o ecrã principal do teu telemóvel",
+   "lead": "Descreves o que queres ver sem abrir nenhuma app, como a próxima reunião e o que precisas de saber, e o Claude faz o widget. Em beta, nos planos pagos.",
+   "svg": "<svg viewBox=\"0 0 640 262\" role=\"img\" aria-label=\"Esquema dos widgets do Claude. Pedes numa conversa um widget para o ecrã principal; o Claude cria-o; adicionas ao ecrã do telemóvel. Cada widget pode usar uma app ligada ou sites que aprovares, atualiza a cada 15 a 60 minutos, pode perguntar ao Claude até 30 vezes por dia e deixa de atualizar se não abrires a app durante cerca de sete dias.\">\n  <defs><marker id=\"a152\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"var(--accent)\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"100\" y=\"26\">1. PEDES NA CONVERSA</text><text x=\"320\" y=\"26\">2. O CLAUDE CRIA</text><text x=\"540\" y=\"26\">3. ECRÃ PRINCIPAL</text></g>\n  <g fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"><rect x=\"15\" y=\"38\" width=\"170\" height=\"72\" rx=\"8\"/><rect x=\"235\" y=\"38\" width=\"170\" height=\"72\" rx=\"8\"/></g>\n  <rect x=\"455\" y=\"38\" width=\"170\" height=\"72\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\" text-anchor=\"middle\"><text x=\"100\" y=\"68\">dizes o que mostra</text><text x=\"100\" y=\"86\">e de onde vem</text><text x=\"320\" y=\"68\">pede-te acesso</text><text x=\"320\" y=\"86\">se precisar de dados</text><text x=\"540\" y=\"68\">adicionas o widget</text><text x=\"540\" y=\"86\">como qualquer outro</text></g>\n  <g stroke=\"var(--accent)\" stroke-width=\"2\" fill=\"none\"><path d=\"M185 74 h46\" marker-end=\"url(#a152)\"/><path d=\"M405 74 h46\" marker-end=\"url(#a152)\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--ink)\">\n    <circle cx=\"30\" cy=\"138\" r=\"5\" fill=\"var(--ok)\"/><text x=\"44\" y=\"142\">usa uma app ligada (só uma por widget) ou sites que aprovares</text>\n    <circle cx=\"30\" cy=\"164\" r=\"5\" fill=\"var(--warn)\"/><text x=\"44\" y=\"168\">atualiza a cada 15 a 60 minutos; até 30 perguntas ao Claude por dia</text>\n    <circle cx=\"30\" cy=\"190\" r=\"5\" fill=\"var(--warn)\"/><text x=\"44\" y=\"194\">cerca de 7 dias sem abrires a app e deixa de atualizar</text>\n    <circle cx=\"30\" cy=\"216\" r=\"5\" fill=\"var(--no)\"/><text x=\"44\" y=\"220\">não dá para partilhar; os dados ficam só naquele aparelho</text>\n  </g>\n  <text x=\"320\" y=\"248\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo a partir das páginas da Anthropic de 14 dez.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo do caminho de um widget. Não é uma captura de ecrã.",
+   "o_que_e": "Um widget é o pequeno quadro de informação que pões no ecrã principal do telemóvel, como o do tempo ou o do calendário. Desde 14 de dezembro, a app do Claude para iPhone, iPad e Android deixa-te pedir um feito à medida: descreves numa conversa o que deve mostrar e com que aspeto, ou partes de um modelo em Definições → Widgets, e depois adicionas o resultado ao ecrã como qualquer outro widget. Segundo a Anthropic, um widget pode ir buscar dados a uma app que tenhas ligada ao Claude (uma por widget) ou a sites que aproves, e pode pedir ao próprio Claude que resuma ou prepare informação, mesmo com a app fechada. Os exemplos da Anthropic: a próxima reunião com o que precisas de saber e um botão para entrar, uma contagem decrescente para um lançamento com as tarefas em falta, um marcador de jogos. Para o mudares, pedes ao Claude. Exige iOS ou iPadOS 26.4 ou mais recente, ou Android 12 ou mais recente, e a versão mais recente da app.",
+   "porque": "A utilidade está em ver, sem abrir nada, a informação que hoje te obriga a entrar em duas ou três apps: a agenda do dia já preparada, o estado de um projeto, um número que acompanhas. Mas é uma versão beta, e a própria Anthropic avisa que o Claude pode não acertar à primeira. Os limites contam. O sistema do telemóvel decide quando o widget atualiza, em regra a cada 15 a 60 minutos, por isso não serve para o que muda ao minuto. Cada widget pode perguntar ao Claude até 30 vezes por dia, e criar, alterar e atualizar widgets gasta do limite de uso do teu plano. Se passares cerca de sete dias sem abrir a app, deixa de atualizar. Os dados que escreves num widget ficam só naquele aparelho, sem cópia de segurança. E o que está no ecrã principal pode ser visto por quem olhar para o telemóvel: pensa nisso antes de lá pores nomes de clientes ou valores.",
+   "passos": [
+    "Atualiza a app do Claude e, se o widget precisar de dados teus, confirma primeiro que a app em causa (por exemplo, o calendário) está ligada ao Claude.",
+    "Numa conversa normal, não anónima, pede o widget com o prompt abaixo e toca em «Allow» se o Claude pedir acesso.",
+    "Abre a app uma vez, toca e mantém o dedo no ecrã principal, escolhe adicionar widget, procura o Claude e seleciona o que criaste; para o mudares, volta à conversa."
+   ],
+   "prompt_titulo": "Prompt · widget da próxima reunião",
+   "prompt": "Cria um widget para o ecrã principal do meu telemóvel, em português de Portugal, de tamanho médio. Deve mostrar: 1) a minha próxima reunião de hoje, com hora e título, a partir de [app de calendário ligada]; 2) até três pontos curtos sobre o que devo saber ou levar preparado; 3) um botão para abrir a reunião. Não mostres nomes de clientes, valores nem texto de emails: usa só o título e a hora. Se não houver mais reuniões hoje, mostra «Sem mais reuniões hoje». Antes de criares, diz-me a que dados vais aceder.",
+   "nota": {
+    "tipo": "Atenção",
+    "texto": "em beta, e a Anthropic só refere os planos Pro, Max e Ultra; não fala dos planos Team e Enterprise nem de restrições por país. No Android, é preciso também o Android System WebView 140 ou mais recente. A maior parte dos conectores de finanças e de saúde não é suportada. No Android, os widgets ficam só no ecrã principal, não no ecrã de bloqueio."
+   },
+   "ficha": [
+    [
+     "Onde",
+     "App do Claude para iPhone, iPad e Android",
+     null
+    ],
+    [
+     "Custo",
+     "Planos Pro, Max e Ultra; gasta do limite de uso",
+     "warn"
+    ],
+    [
+     "Em Portugal",
+     "Não indicado pela Anthropic; o Claude está disponível",
+     "warn"
+    ],
+    [
+     "Estado",
+     "Beta desde 14 dez.",
+     "warn"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Anthropic, Ask Claude for a Home Screen widget (14 dez.)",
+     "https://claude.com/changelog/home-screen-widgets-from-claude"
+    ],
+    [
+     "Anthropic, Make your own phone widgets with Claude (14 dez.)",
+     "https://claude.com/resources/articles/make-widgets"
+    ],
+    [
+     "Anthropic, Ajuda: Make your own Home Screen widgets with Claude for iOS",
+     "https://support.claude.com/en/articles/18999074"
+    ],
+    [
+     "Anthropic, Ajuda: Make your own home screen widgets with Claude for Android",
+     "https://support.claude.com/en/articles/18999073"
+    ]
+   ],
+   "etiquetas": [
+    "claude",
+    "conectores",
+    "produtividade",
+    "pago",
+    "prompt"
+   ]
+  },
+  {
+   "id": "suposicoes",
+   "slug": "pedir-a-ia-lista-de-suposicoes",
+   "tipo": "Técnica",
+   "categoria": "Técnica",
+   "produto": "Suposições à vista",
+   "data_anuncio": "2026-12-17",
+   "kicker_data": "método",
+   "titulo": "Pede sempre, com o trabalho, a lista do que a IA assumiu por ti",
+   "lead": "Quando falta informação, a IA preenche o vazio e não avisa. Pede o resultado e, à parte, o que foi assumido, o que ficou por fazer e o que deves confirmar.",
+   "svg": "<svg viewBox=\"0 0 640 250\" role=\"img\" aria-label=\"Esquema da lista de suposições. Sem a lista, recebes só o resultado e as decisões que a IA tomou por ti ficam escondidas. Com a lista, recebes o resultado e, à parte, o que a IA assumiu, o que não fez e o que deves confirmar, e corriges em minutos o que estiver errado.\">\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"var(--muted)\" text-anchor=\"middle\"><text x=\"160\" y=\"26\">SÓ O RESULTADO</text><text x=\"480\" y=\"26\">RESULTADO + SUPOSIÇÕES</text></g>\n  <rect x=\"15\" y=\"38\" width=\"290\" height=\"140\" rx=\"8\" fill=\"var(--surface)\" stroke=\"var(--line)\" stroke-width=\"1.5\"/>\n  <rect x=\"335\" y=\"38\" width=\"290\" height=\"140\" rx=\"8\" fill=\"var(--accent-soft)\" stroke=\"var(--accent)\" stroke-width=\"1.5\"/>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"var(--ink)\">\n    <text x=\"32\" y=\"66\" font-weight=\"600\">«Aqui está o orçamento.»</text>\n    <circle cx=\"38\" cy=\"94\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"98\">IVA incluído ou não? não diz</text>\n    <circle cx=\"38\" cy=\"122\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"126\">prazo inventado para preencher</text>\n    <circle cx=\"38\" cy=\"150\" r=\"5\" fill=\"var(--no)\"/><text x=\"52\" y=\"154\">descobres quando o cliente ligar</text>\n    <text x=\"352\" y=\"66\" font-weight=\"600\">«Orçamento + o que assumi.»</text>\n    <circle cx=\"358\" cy=\"94\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"98\">assumi: preços sem IVA</text>\n    <circle cx=\"358\" cy=\"122\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"126\">não fiz: prazo, faltam dados</text>\n    <circle cx=\"358\" cy=\"150\" r=\"5\" fill=\"var(--ok)\"/><text x=\"372\" y=\"154\">confirma: desconto da linha 3</text>\n  </g>\n  <text x=\"320\" y=\"210\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"var(--muted)\" text-anchor=\"middle\">Esquema ilustrativo, com um caso fictício.</text>\n</svg>",
+   "legenda": "Esquema ilustrativo, com um caso fictício.",
+   "o_que_e": "Um pedido nunca diz tudo. Pedes um orçamento e não dizes se os preços levam IVA; pedes o resumo de um relatório e não dizes para quem é; pedes uma tabela e uma das colunas tem datas em dois formatos. Uma pessoa perguntava. Um assistente de IA, quase sempre, decide sozinho e entrega um resultado limpo, sem sinal de que houve uma decisão. O método é pedir que essas decisões venham à vista: junto com o trabalho, uma lista curta com três partes. O que assumi (e o que mudaria se a suposição estiver errada), o que não fiz ou deixei incompleto, e o que deves confirmar antes de usar. Lês a lista primeiro, corriges as suposições erradas numa frase e só depois revês o resultado. A ideia vem da rubrica de análise da newsletter The Code de 16 de dezembro, sobre a proposta de pôr os agentes de programação a entregar provas do trabalho feito, para a revisão ser rápida; aqui fica a versão para documentos, contas e textos.",
+   "porque": "Rever um trabalho feito por IA custa tempo porque não sabes onde olhar: tudo tem o mesmo ar acabado. A lista de suposições diz-te onde estão os pontos frágeis e transforma uma revisão de vinte minutos numa de cinco. Funciona com qualquer assistente e ganha importância quando ele trabalha mais tempo sozinho, a criar ficheiros ou a navegar: quanto mais passos dá sem ti, mais decisões toma por ti. Dois limites. A lista é feita pelo mesmo modelo, por isso pode estar incompleta: é um mapa para a tua revisão, não a substitui, e os números importantes continuam a ter de ser conferidos na origem. E não a deixes crescer: se vierem vinte suposições, o pedido estava vago demais, e compensa reescrevê-lo com a informação que faltava.",
+   "passos": [
+    "Acrescenta o prompt abaixo ao fim de qualquer pedido de trabalho (um documento, uma conta, um resumo, uma tabela).",
+    "Lê primeiro a lista: corrige numa frase as suposições erradas e pede que refaça só as partes afetadas.",
+    "Se usas o mesmo assistente todos os dias, guarda a regra nas instruções personalizadas ou de projeto, para vir sempre."
+   ],
+   "prompt_titulo": "Prompt · resultado com suposições à vista",
+   "prompt": "Depois do resultado, acrescenta uma secção chamada «Antes de usares», com três listas curtas: 1) O que assumi: cada decisão que tomaste por falta de informação minha e o que mudaria no resultado se estiver errada; 2) O que não fiz: partes do pedido que ficaram por fazer ou incompletas, e porquê; 3) O que deves confirmar: números, datas, nomes e factos que não vêm do material que te dei. Sê específico, indicando a linha, a página ou o parágrafo. Se não assumiste nada, escreve «nenhuma suposição»; não inventes pontos para encher a lista.",
+   "nota": null,
+   "ficha": [
+    [
+     "Onde",
+     "Qualquer assistente de IA (ChatGPT, Gemini, Claude, Copilot…)",
+     null
+    ],
+    [
+     "Custo",
+     "Gratuito",
+     "ok"
+    ],
+    [
+     "Em Portugal",
+     "Sim",
+     "ok"
+    ],
+    [
+     "Estado",
+     "Método, não depende de produto",
+     "ok"
+    ],
+    [
+     "Testado",
+     "Não pela redação",
+     "no"
+    ]
+   ],
+   "fontes": [
+    [
+     "Anthropic, Prompting best practices",
+     "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    ],
+    [
+     "OpenAI, Ajuda: Prompt engineering best practices for ChatGPT",
+     "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+    ]
+   ],
+   "etiquetas": [
+    "técnica",
+    "prompt",
+    "verificação",
+    "qualidade"
+   ]
+  }
+ ],
+ "fica_de_fora": {
+  "titulo": "Skydive, o ChatGPT a comandar o teu Mac (OpenAI, 14 dez.)",
+  "texto": "A OpenAI apresentou o Skydive, uma nova forma de o ChatGPT usar o computador por ti na app para Mac: vê o ecrã, clica, escreve e navega entre apps a partir de um pedido falado ou escrito, e pode também limitar-se a mostrar-te onde clicar. Segundo a OpenAI, faz uma pausa antes de ações como enviar uma mensagem ou apagar ficheiros de vez, e devolve-te o controlo quando mexes no rato. Fica de fora porque, nos planos Pro, não está disponível no Espaço Económico Europeu, no Reino Unido nem na Suíça; a OpenAI diz que está a trabalhar para lá chegar, sem data. Em Portugal, só quem tiver um lugar Business Premium numa conta de empresa o pode usar, e não existe ainda para Windows.",
+  "lead": "O Skydive põe o ChatGPT a comandar o Mac por voz ou texto, mas os planos Pro do Espaço Económico Europeu ficam, para já, sem ele.",
+  "fonte": [
+   "OpenAI, Meet Skydive (14 dez.)",
+   "https://openai.com/index/meet-skydive/"
+  ],
+  "etiquetas": [
+   "chatgpt",
+   "agentes",
+   "pago"
+  ]
+ },
+ "conceito": {
+  "nome": "Nível de raciocínio",
+  "slug": "nivel-de-raciocinio",
+  "sub": "quanto tempo o modelo trabalha antes de te responder",
+  "liga": "liga à peça 01",
+  "lead": "O que é o nível de raciocínio de um assistente de IA, quando compensa subi-lo e três hábitos para não gastares o teu limite sem precisar.",
+  "intro": "Os assistentes de IA atuais têm, em regra, duas maneiras de responder. Na rápida, o modelo começa a escrever a resposta de imediato. Na outra, trabalha primeiro em passos que não aparecem na resposta: divide o problema, experimenta um caminho, confere o resultado, e só depois responde. A isso chama-se raciocínio, ou «pensar», e o nível de raciocínio é o botão que regula quanto desse trabalho o modelo pode fazer. A OpenAI define-o como o controlo do tempo que o modelo pode gastar num pedido. É o controlo deslizante de que fala a peça 01: no ChatGPT vai de Instant a níveis como Medium e High, e outros assistentes têm opções parecidas com outros nomes.",
+  "svg": "<svg viewBox=\"0 0 640 240\" role=\"img\" aria-label=\"Esquema do nível de raciocínio. O mesmo pedido pode seguir dois caminhos. No nível rápido, o modelo responde logo: é imediato e gasta pouco. No nível alto, o modelo trabalha primeiro em passos que não vês, planeia, verifica e só depois responde: demora mais e gasta mais do teu limite, mas costuma acertar mais em problemas com vários passos.\">\n  <defs><marker id=\"ah15\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\"/></marker></defs>\n  <g font-family=\"IBM Plex Mono, monospace\" font-size=\"11\" fill=\"currentColor\" opacity=\".8\" text-anchor=\"middle\"><text x=\"80\" y=\"26\">O TEU PEDIDO</text><text x=\"330\" y=\"26\">O QUE O MODELO FAZ</text><text x=\"560\" y=\"26\">RESPOSTA</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"15\" y=\"92\" width=\"130\" height=\"48\" rx=\"8\"/><rect x=\"495\" y=\"44\" width=\"130\" height=\"48\" rx=\"8\"/><rect x=\"495\" y=\"140\" width=\"130\" height=\"48\" rx=\"8\"/></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"><rect x=\"215\" y=\"140\" width=\"66\" height=\"48\" rx=\"8\"/><rect x=\"297\" y=\"140\" width=\"66\" height=\"48\" rx=\"8\"/><rect x=\"379\" y=\"140\" width=\"66\" height=\"48\" rx=\"8\"/></g>\n  <g font-family=\"IBM Plex Sans, sans-serif\" font-size=\"13\" fill=\"currentColor\" text-anchor=\"middle\"><text x=\"80\" y=\"121\">a mesma pergunta</text><text x=\"330\" y=\"62\">nível rápido: responde logo</text><text x=\"248\" y=\"169\">planeia</text><text x=\"330\" y=\"169\">resolve</text><text x=\"412\" y=\"169\">verifica</text><text x=\"560\" y=\"73\">imediata</text><text x=\"560\" y=\"169\">mais cuidada</text></g>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M145 106 C 190 100, 200 68, 232 68\" /><path d=\"M428 68 h63\" marker-end=\"url(#ah15)\"/><path d=\"M145 126 C 180 132, 185 164, 211 164\" marker-end=\"url(#ah15)\"/><path d=\"M281 164 h12\" marker-end=\"url(#ah15)\"/><path d=\"M363 164 h12\" marker-end=\"url(#ah15)\"/><path d=\"M445 164 h46\" marker-end=\"url(#ah15)\"/></g>\n  <text x=\"20\" y=\"222\" font-family=\"IBM Plex Sans, sans-serif\" font-size=\"12\" fill=\"currentColor\" opacity=\".8\">A tracejado, os passos que não vês: demoram mais e gastam mais do teu limite. Esquema simplificado.</text>\n</svg>",
+  "corpo": "Mais raciocínio não é uma versão «melhor» do mesmo assistente para tudo. Compensa em pedidos com vários passos ou com restrições que se cruzam: comparar duas propostas, planear uma viagem com horários e orçamento, encontrar o erro numa folha de cálculo. Para reformular uma frase ou responder a uma pergunta direta, só acrescenta espera. E tem custo: os passos intermédios também são tokens, de que falámos na edição 9, por isso um nível alto demora mais e gasta mais do limite do teu plano. É por isso que, no ChatGPT, o texto no Instant não desconta e os níveis acima descontam. Dois limites a ter presentes. Raciocinar mais não dá ao modelo informação que ele não tem: se o documento certo não estiver na conversa, um nível alto só produz um erro mais bem argumentado. E o resumo do «pensamento» que alguns assistentes mostram é uma ajuda para acompanhares, não uma prova de que a resposta está certa.",
+  "habitos": [
+   [
+    "Começa pelo nível rápido:",
+    "sobe só quando a resposta falhar ou quando o pedido tiver vários passos e condições. Para a maior parte das perguntas do dia a dia, chega."
+   ],
+   [
+    "Sobe o nível para decisões, não para texto:",
+    "contas, comparações, planos e análises de documentos ganham com mais raciocínio; reescritas, traduções e emails curtos raramente."
+   ],
+   [
+    "Vê o que está a ser usado:",
+    "quando o assistente muda de nível sozinho, repara no indicador na conversa e, de vez em quando, no teu limite de uso. Se não queres surpresas, escolhe tu o nível."
+   ]
+  ],
+  "aprofundar": [
+   [
+    "OpenAI, Ajuda: Choosing a model in ChatGPT",
+    "https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt"
+   ],
+   [
+    "Anthropic, Thinking",
+    "https://platform.claude.com/docs/en/build-with-claude/thinking"
+   ]
+  ],
+  "etiquetas": [
+   "conceito",
+   "chatgpt",
+   "tokens",
+   "qualidade"
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
  "publicacao": "Inteligências",
- "gerado": "2026-12-14T14:00:11+00:00",
+ "gerado": "2026-12-17T14:05:37+00:00",
  "edicoes": [
   {
    "numero": 1,
@@ -1312,6 +1312,113 @@
      "prompt",
      "qualidade",
      "privacidade"
+    ]
+   }
+  },
+  {
+   "numero": 15,
+   "data": "2026-12-17",
+   "url": "/edicoes/015",
+   "pecas": [
+    {
+     "id": "juntos",
+     "slug": "chatgpt-junta-chat-work-uma-conversa",
+     "tipo": "Notícia",
+     "categoria": "Assistentes",
+     "produto": "ChatGPT – Chat e Work juntos",
+     "data_anuncio": "2026-12-14",
+     "titulo": "O ChatGPT junta o Chat e o Work numa só conversa, e passa a escolher sozinho quanto «pensa»",
+     "lead": "No Plus, Pro e Business acabam os dois separadores: a mesma conversa responde depressa ou sobe de nível. O texto no Instant não gasta do teu limite.",
+     "etiquetas": [
+      "chatgpt",
+      "agentes",
+      "produtividade",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "Não executes nada ainda: não cries ficheiros, não abras o navegador e não mudes de nível de raciocínio. Quero [resultado, por exemplo uma apresentação de 8 diapositivos sobre os resultados do trimestre]. Diz-me, em português de Portugal e em poucas linhas: 1) os passos que darias; 2) que ficheiros ou páginas precisarias de abrir ou criar; 3) que ações não se podem desfazer; 4) o que te falta saber para começar. Espera pela minha confirmação antes de avançar.",
+     "url": "/edicoes/015/chatgpt-junta-chat-work-uma-conversa"
+    },
+    {
+     "id": "nano",
+     "slug": "gemini-nano-banana-3-editar-parte-imagem",
+     "tipo": "Notícia",
+     "categoria": "Imagem",
+     "produto": "App Gemini – Nano Banana 3",
+     "data_anuncio": "2026-12-08",
+     "titulo": "O Gemini passa a editar só uma parte da imagem: muda uma cor, um tipo de letra ou um fundo sem mexer no resto",
+     "lead": "Com o Nano Banana 3, selecionas um objeto, recoloris com o código da tua cor, apagas o que está a mais ou tiras o fundo. Está na app Gemini, também sem pagar.",
+     "etiquetas": [
+      "gemini",
+      "imagem",
+      "marca",
+      "marketing",
+      "grátis"
+     ],
+     "prompt": "Nesta imagem, altera apenas [elemento, por exemplo a caixa do produto / o texto do preço]. Alteração: [por exemplo, muda a cor para #1F4E79 / escreve «12,50 €» em vez de «14,00 €», com o mesmo tipo de letra e o mesmo tamanho]. Não mudes mais nada: mantém o enquadramento, a luz, o fundo, os outros textos e o aspeto do produto exatamente como estão. Se não conseguires fazer a alteração sem mexer noutros elementos, diz-me antes de gerar a imagem.",
+     "url": "/edicoes/015/gemini-nano-banana-3-editar-parte-imagem"
+    },
+    {
+     "id": "widgets",
+     "slug": "claude-widgets-ecra-principal-telemovel",
+     "tipo": "Notícia",
+     "categoria": "Telemóvel",
+     "produto": "Claude – widgets no ecrã principal",
+     "data_anuncio": "2026-12-14",
+     "titulo": "O Claude passa a criar widgets à medida para o ecrã principal do teu telemóvel",
+     "lead": "Descreves o que queres ver sem abrir nenhuma app, como a próxima reunião e o que precisas de saber, e o Claude faz o widget. Em beta, nos planos pagos.",
+     "etiquetas": [
+      "claude",
+      "conectores",
+      "produtividade",
+      "pago",
+      "prompt"
+     ],
+     "prompt": "Cria um widget para o ecrã principal do meu telemóvel, em português de Portugal, de tamanho médio. Deve mostrar: 1) a minha próxima reunião de hoje, com hora e título, a partir de [app de calendário ligada]; 2) até três pontos curtos sobre o que devo saber ou levar preparado; 3) um botão para abrir a reunião. Não mostres nomes de clientes, valores nem texto de emails: usa só o título e a hora. Se não houver mais reuniões hoje, mostra «Sem mais reuniões hoje». Antes de criares, diz-me a que dados vais aceder.",
+     "url": "/edicoes/015/claude-widgets-ecra-principal-telemovel"
+    },
+    {
+     "id": "suposicoes",
+     "slug": "pedir-a-ia-lista-de-suposicoes",
+     "tipo": "Técnica",
+     "categoria": "Técnica",
+     "produto": "Suposições à vista",
+     "data_anuncio": "2026-12-17",
+     "titulo": "Pede sempre, com o trabalho, a lista do que a IA assumiu por ti",
+     "lead": "Quando falta informação, a IA preenche o vazio e não avisa. Pede o resultado e, à parte, o que foi assumido, o que ficou por fazer e o que deves confirmar.",
+     "etiquetas": [
+      "técnica",
+      "prompt",
+      "verificação",
+      "qualidade"
+     ],
+     "prompt": "Depois do resultado, acrescenta uma secção chamada «Antes de usares», com três listas curtas: 1) O que assumi: cada decisão que tomaste por falta de informação minha e o que mudaria no resultado se estiver errada; 2) O que não fiz: partes do pedido que ficaram por fazer ou incompletas, e porquê; 3) O que deves confirmar: números, datas, nomes e factos que não vêm do material que te dei. Sê específico, indicando a linha, a página ou o parágrafo. Se não assumiste nada, escreve «nenhuma suposição»; não inventes pontos para encher a lista.",
+     "url": "/edicoes/015/pedir-a-ia-lista-de-suposicoes"
+    }
+   ],
+   "fica_de_fora": [
+    {
+     "id": "out-h",
+     "titulo": "Skydive, o ChatGPT a comandar o teu Mac (OpenAI, 14 dez.)",
+     "lead": "O Skydive põe o ChatGPT a comandar o Mac por voz ou texto, mas os planos Pro do Espaço Económico Europeu ficam, para já, sem ele.",
+     "etiquetas": [
+      "chatgpt",
+      "agentes",
+      "pago"
+     ]
+    }
+   ],
+   "conceito": {
+    "id": "c-h",
+    "slug": "nivel-de-raciocinio",
+    "url": "/conceitos/nivel-de-raciocinio",
+    "nome": "Nível de raciocínio",
+    "lead": "O que é o nível de raciocínio de um assistente de IA, quando compensa subi-lo e três hábitos para não gastares o teu limite sem precisar.",
+    "etiquetas": [
+     "conceito",
+     "chatgpt",
+     "tokens",
+     "qualidade"
     ]
    }
   }
